@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<base href="/metro-parking/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230A84FF'/><g fill='white'><rect x='24' y='44' width='52' height='24' rx='9'/><rect x='32' y='32' width='36' height='18' rx='8'/><circle cx='36' cy='70' r='6'/><circle cx='64' cy='70' r='6'/></g></svg>">
+<style>
+  :root{
+    --blue:#0A84FF; --ink:#0B0B0C; --muted:#6E6E73; --line:#E5E5EA;
+    --bg:#FFFFFF; --bg-soft:#F5F5F7; --card:#FFFFFF; --radius:18px;
+    --ui:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --ink:#F5F5F7; --muted:#98989D; --line:#2C2C2E; --bg:#000000; --bg-soft:#121214; --card:#1C1C1E; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--ui);background:var(--bg);color:var(--ink);line-height:1.65;
+       -webkit-font-smoothing:antialiased}
+  a{color:var(--blue);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);
+         backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);
+         border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:56px;max-width:1080px;
+       margin:0 auto;padding:0 20px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--ink);font-size:17px}
+  .brand:hover{text-decoration:none}
+  .mark{width:28px;height:28px;border-radius:8px;background:var(--blue);display:grid;place-items:center;flex:none}
+  .nav-links{display:flex;gap:22px;font-size:15px} .nav-links a{color:var(--muted)}
+  main{padding:48px 0 20px}
+  h1{font-size:clamp(28px,5vw,40px);letter-spacing:-.025em;margin:0 0 10px;font-weight:700}
+  .lede{color:var(--muted);font-size:17px;margin:0 0 30px}
+  h2{font-size:19px;font-weight:600;margin:38px 0 12px;letter-spacing:-.01em}
+  p,li{color:var(--muted);font-size:16px}
+  strong{color:var(--ink);font-weight:600}
+  .contact{background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+  .contact p{margin:0}
+  .faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+  details{border-bottom:1px solid var(--line)}
+  details:last-child{border-bottom:none}
+  summary{cursor:pointer;padding:17px 20px;font-weight:600;font-size:16px;color:var(--ink);
+          list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--muted);font-weight:400;font-size:20px;flex:none;line-height:1}
+  details[open] summary::after{content:"\2212"}
+  details p{margin:0;padding:0 20px 18px}
+  footer{padding:40px 0;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:14px;
+         margin-top:44px}
+  .foot-links{display:flex;gap:22px;justify-content:center;margin-bottom:12px;flex-wrap:wrap}
+  :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+</style>
+<title>How to See Past Guest Parking History - Metro Parking</title>
+<meta name="description" content="Look back at past guest parking at your address. Learn where permit history lives and how to read expired permits by their status badge.">
+<link rel="canonical" href="https://nithinrgaddam.github.io/metro-parking/guides/active-permits-and-usage-tab/see-past-guest-parking-history/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Metro Parking">
+<meta property="og:title" content="How to See Past Guest Parking History - Metro Parking">
+<meta property="og:description" content="Look back at past guest parking at your address. Learn where permit history lives and how to read expired permits by their status badge.">
+<meta property="og:url" content="https://nithinrgaddam.github.io/metro-parking/guides/active-permits-and-usage-tab/see-past-guest-parking-history/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://nithinrgaddam.github.io/metro-parking/guides/active-permits-and-usage-tab/see-past-guest-parking-history/#article",
+   "headline": "How do I see past guest parking history?",
+   "description": "Look back at past guest parking at your address. Learn where permit history lives and how to read expired permits by their status badge.",
+   "url": "https://nithinrgaddam.github.io/metro-parking/guides/active-permits-and-usage-tab/see-past-guest-parking-history/",
+   "mainEntityOfPage": "https://nithinrgaddam.github.io/metro-parking/guides/active-permits-and-usage-tab/see-past-guest-parking-history/",
+   "datePublished": "2026-12-01",
+   "dateModified": "2026-12-01",
+   "author": {
+    "@type": "Organization",
+    "name": "Metro Parking",
+    "url": "https://nithinrgaddam.github.io/metro-parking/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Metro Parking",
+    "url": "https://nithinrgaddam.github.io/metro-parking/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can I still see expired guest permits?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The Usage tab lists all parking at your address, and expired permits are marked with an expired status badge. Scroll the list and look for that badge."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the Usage tab show only my own guests?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It shows all parking at your address, with a live status badge on each permit. Use the badge to tell what is active, upcoming or expired."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I need records older than the list shows?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ask your property management or leasing office. They run the guest parking system the permits are filed with, so they are the right place for older records."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does deleting my account remove my parking history?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Delete Account in Settings erases your saved vehicles, contact details, passcode and parking history from your device and signs you out. Check anything you want to keep before you delete."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I download Metro Parking today?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not yet. Metro Parking is an iPhone app that is coming to the App Store, and it is for iPhone only."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Metro Parking",
+     "item": "https://nithinrgaddam.github.io/metro-parking/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://nithinrgaddam.github.io/metro-parking/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Active Permits and Usage Tab",
+     "item": "https://nithinrgaddam.github.io/metro-parking/guides/active-permits-and-usage-tab/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "How do I see past guest parking history?"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>.seo-crumbs{font-size:13px;opacity:.7;margin-bottom:12px}.seo-crumbs a{text-decoration:underline;text-underline-offset:3px}.seo-meta{font-size:12px;opacity:.6;letter-spacing:.06em;text-transform:uppercase}.seo-answer{font-size:1.12em}.seo-related li{margin-bottom:6px}.seo-cta{margin:32px 0;padding:22px;border:1px solid rgba(127,127,127,.25);border-radius:12px}</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">
+        <svg width="17" height="17" viewBox="0 0 100 100" aria-hidden="true"><g fill="white"><rect x="24" y="44" width="52" height="24" rx="9"/><rect x="32" y="32" width="36" height="18" rx="8"/><circle cx="36" cy="70" r="6"/><circle cx="64" cy="70" r="6"/></g></svg>
+      </span>
+      Metro Parking
+    </a>
+    <nav class="nav-links">
+      <a href="privacy.html">Privacy</a>
+      <a href="index.html">Home</a>
+    </nav>
+  </div>
+</header>
+
+
+<main><div class="wrap"><p class="seo-crumbs"><a href="/guides/">Guides</a> / <a href="/guides/active-permits-and-usage-tab/">Active Permits and Usage Tab</a></p>
+<h1>How do I see past guest parking history?</h1>
+<p class="seo-meta">Updated 2026-12-01</p>
+<p class="seo-answer">Past guest parking history is kept wherever the permits were filed. Open the guest parking portal or app your property uses and look for a permits or history list, where past permits are marked expired. Confirmation emails and texts are a second record. If neither shows what you need, ask your leasing office or property management, since they run the system behind the permits.</p>
+<h2>Where guest parking history lives</h2>
+<p>Every guest permit is filed with a guest parking system, so that is the first place a record exists. Your property decides what that system lets you see, so what you find can differ from one community to the next.</p>
+<ul><li><strong>The guest parking portal or app.</strong> Look for a tab or page named permits, history or usage. Past permits are usually listed with an expired mark.</li><li><strong>Confirmation emails and texts.</strong> If you got a message each time you registered a guest, search your inbox for the property name or the words guest parking.</li><li><strong>Your own notes.</strong> A calendar entry or a note on your phone can fill any gaps, such as the date of a weekend visit.</li><li><strong>Your leasing office.</strong> Property management can tell you what records they can share with you.</li></ul>
+<p>Start with the list you can open yourself. It is the quickest option and it needs no one else.</p>
+<h2>How to look back in the Usage tab</h2>
+<p>Metro Parking is an iPhone app, coming to the App Store, that files guest permits for you. Its <strong>Usage</strong> tab shows all parking at your address, so one screen covers what is parked now, what is coming up and what is already over.</p>
+<ul><li>Open Metro Parking on your iPhone and tap the <strong>Usage</strong> tab.</li><li>Scroll through the list of parking at your address.</li><li>Check the status badge on each permit. Expired permits are the parking that has already ended.</li><li>Match the entries against your calendar or messages to place a particular visit.</li></ul>
+<p>The app works once you have added your unit and parking passcode in Settings. The passcode comes from your property management or leasing office, not from the app.</p>
+<p>If you want to confirm that a recent permit went through, see <a href="/metro-parking/guides/active-permits-and-usage-tab/check-guest-parking-registration-worked/">How do I know my guest parking registration worked?</a></p>
+<h2>Reading the status badges</h2>
+<p>Each permit carries a live status badge: active, upcoming or expired. The badge updates as time passes, so a permit that read upcoming this morning can read expired tonight without you doing anything.</p>
+<ul><li><strong>Active</strong> - the permit is running right now.</li><li><strong>Upcoming</strong> - the permit starts later.</li><li><strong>Expired</strong> - the permit has ended. These entries are your history.</li></ul>
+<p>For a closer look at each one, read <a href="/metro-parking/guides/active-permits-and-usage-tab/permit-status-active-upcoming-expired/">What do active, upcoming and expired parking permits mean?</a> If you find a permit you no longer need, you can cancel it from the same list. Here is how: <a href="/metro-parking/guides/active-permits-and-usage-tab/cancel-guest-parking-permit/">How do I cancel a guest parking permit?</a></p>
+<h2>What the history can and cannot tell you</h2>
+<p>The Usage tab is a look-back at the parking registered for your address. Treat it as a record of permits, not as proof of who was physically parked at a given moment.</p>
+<ul><li><strong>Older records.</strong> If you need something that is not in the list, ask your property management or leasing office, since they run the guest parking system your permits go into.</li><li><strong>Hours this month.</strong> Monthly hours tracking shows month-to-date parking hours for each vehicle, so it helps you see where you stand against your community's limit this month. It is a current-month view, not a long archive.</li><li><strong>Delete Account.</strong> In Settings, Delete Account erases your saved vehicles, contact details, passcode and parking history from your device and signs you out. Look back at anything you need before you use it.</li></ul>
+<p>Questions about your history in the app can go to <a href="/metro-parking/support.html">Support</a> by email. To see how your data is handled, read the <a href="/metro-parking/privacy.html">Privacy Policy</a>. You can also start from the <a href="/metro-parking/">Metro Parking home page</a>.</p>
+<div class="seo-cta"><p><strong>Metro Parking</strong> registers guest parking at your community with one tap, shows every active permit and warns you before one expires. Coming to the App Store.</p><p><a href="/">Learn more</a></p></div>
+<h2>Frequently asked questions</h2>
+<h3>Can I still see expired guest permits?</h3><p>Yes. The Usage tab lists all parking at your address, and expired permits are marked with an expired status badge. Scroll the list and look for that badge.</p>
+<h3>Does the Usage tab show only my own guests?</h3><p>It shows all parking at your address, with a live status badge on each permit. Use the badge to tell what is active, upcoming or expired.</p>
+<h3>What if I need records older than the list shows?</h3><p>Ask your property management or leasing office. They run the guest parking system the permits are filed with, so they are the right place for older records.</p>
+<h3>Does deleting my account remove my parking history?</h3><p>Delete Account in Settings erases your saved vehicles, contact details, passcode and parking history from your device and signs you out. Check anything you want to keep before you delete.</p>
+<h3>Can I download Metro Parking today?</h3><p>Not yet. Metro Parking is an iPhone app that is coming to the App Store, and it is for iPhone only.</p>
+<h2>Related guides</h2><ul class="seo-related"><li><a href="/guides/active-permits-and-usage-tab/cancel-guest-parking-permit/">How do I cancel a guest parking permit?</a></li><li><a href="/guides/active-permits-and-usage-tab/guest-parking-for-a-party/">How do I handle guest parking for a party with several cars?</a></li><li><a href="/guides/active-permits-and-usage-tab/permit-status-active-upcoming-expired/">What do active, upcoming and expired parking permits mean?</a></li><li><a href="/guides/active-permits-and-usage-tab/check-guest-parking-registration-worked/">How do I know my guest parking registration worked?</a></li><li><a href="/guides/one-tap-guest-registration/how-long-to-register-guest-parking/">How long should I register guest parking for?</a></li><li><a href="/guides/one-tap-guest-registration/guest-parking-dinner-guest-tonight/">How do I set up guest parking for a dinner guest tonight?</a></li></ul></div></main>
+
+
+<footer>
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+    <p>&copy; <span id="y"></span> Metro Parking. Not affiliated with Apple Inc.</p>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
