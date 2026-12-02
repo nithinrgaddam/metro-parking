@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<base href="/metro-parking/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230A84FF'/><g fill='white'><rect x='24' y='44' width='52' height='24' rx='9'/><rect x='32' y='32' width='36' height='18' rx='8'/><circle cx='36' cy='70' r='6'/><circle cx='64' cy='70' r='6'/></g></svg>">
+<style>
+  :root{
+    --blue:#0A84FF; --ink:#0B0B0C; --muted:#6E6E73; --line:#E5E5EA;
+    --bg:#FFFFFF; --bg-soft:#F5F5F7; --card:#FFFFFF; --radius:18px;
+    --ui:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --ink:#F5F5F7; --muted:#98989D; --line:#2C2C2E; --bg:#000000; --bg-soft:#121214; --card:#1C1C1E; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--ui);background:var(--bg);color:var(--ink);line-height:1.65;
+       -webkit-font-smoothing:antialiased}
+  a{color:var(--blue);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);
+         backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);
+         border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:56px;max-width:1080px;
+       margin:0 auto;padding:0 20px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--ink);font-size:17px}
+  .brand:hover{text-decoration:none}
+  .mark{width:28px;height:28px;border-radius:8px;background:var(--blue);display:grid;place-items:center;flex:none}
+  .nav-links{display:flex;gap:22px;font-size:15px} .nav-links a{color:var(--muted)}
+  main{padding:48px 0 20px}
+  h1{font-size:clamp(28px,5vw,40px);letter-spacing:-.025em;margin:0 0 10px;font-weight:700}
+  .lede{color:var(--muted);font-size:17px;margin:0 0 30px}
+  h2{font-size:19px;font-weight:600;margin:38px 0 12px;letter-spacing:-.01em}
+  p,li{color:var(--muted);font-size:16px}
+  strong{color:var(--ink);font-weight:600}
+  .contact{background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+  .contact p{margin:0}
+  .faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+  details{border-bottom:1px solid var(--line)}
+  details:last-child{border-bottom:none}
+  summary{cursor:pointer;padding:17px 20px;font-weight:600;font-size:16px;color:var(--ink);
+          list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--muted);font-weight:400;font-size:20px;flex:none;line-height:1}
+  details[open] summary::after{content:"\2212"}
+  details p{margin:0;padding:0 20px 18px}
+  footer{padding:40px 0;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:14px;
+         margin-top:44px}
+  .foot-links{display:flex;gap:22px;justify-content:center;margin-bottom:12px;flex-wrap:wrap}
+  :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+</style>
+<title>Registered guest parking for the wrong car - Metro Parking</title>
+<meta name="description" content="Picked the wrong vehicle for a guest parking permit? Find it in the Usage tab, cancel it from the list, then register again with the right plate.">
+<link rel="canonical" href="https://nithinrgaddam.github.io/metro-parking/guides/active-permits-and-usage-tab/registered-guest-parking-wrong-car/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Metro Parking">
+<meta property="og:title" content="Registered guest parking for the wrong car - Metro Parking">
+<meta property="og:description" content="Picked the wrong vehicle for a guest parking permit? Find it in the Usage tab, cancel it from the list, then register again with the right plate.">
+<meta property="og:url" content="https://nithinrgaddam.github.io/metro-parking/guides/active-permits-and-usage-tab/registered-guest-parking-wrong-car/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://nithinrgaddam.github.io/metro-parking/guides/active-permits-and-usage-tab/registered-guest-parking-wrong-car/#article",
+   "headline": "I registered guest parking for the wrong car. How do I fix it?",
+   "description": "Picked the wrong vehicle for a guest parking permit? Find it in the Usage tab, cancel it from the list, then register again with the right plate.",
+   "url": "https://nithinrgaddam.github.io/metro-parking/guides/active-permits-and-usage-tab/registered-guest-parking-wrong-car/",
+   "mainEntityOfPage": "https://nithinrgaddam.github.io/metro-parking/guides/active-permits-and-usage-tab/registered-guest-parking-wrong-car/",
+   "datePublished": "2026-12-02",
+   "dateModified": "2026-12-02",
+   "author": {
+    "@type": "Organization",
+    "name": "Metro Parking",
+    "url": "https://nithinrgaddam.github.io/metro-parking/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Metro Parking",
+    "url": "https://nithinrgaddam.github.io/metro-parking/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can I change the plate on a permit instead of cancelling it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The fix is to cancel the permit from the Usage tab list and register again with the right saved plate. Because your plates are already saved, it takes two short steps."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does registering again use another free registration?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Registering again is a new registration. The first 3 registrations are free and Metro Parking Pro removes that limit, so if you are close to 3, check the vehicle before you tap."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I know the new registration worked?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Open the Usage tab and look for the new permit with the right plate and an active or upcoming badge. The registration check guide has more."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if my guest's car was ticketed before I fixed it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Talk to your leasing office or property management with the details of the stay. They decide how tickets are handled, and the fix in the app only affects permits from now on."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Metro Parking",
+     "item": "https://nithinrgaddam.github.io/metro-parking/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://nithinrgaddam.github.io/metro-parking/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Active Permits and Usage Tab",
+     "item": "https://nithinrgaddam.github.io/metro-parking/guides/active-permits-and-usage-tab/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "I registered guest parking for the wrong car. How do I fix it?"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>.seo-crumbs{font-size:13px;opacity:.7;margin-bottom:12px}.seo-crumbs a{text-decoration:underline;text-underline-offset:3px}.seo-meta{font-size:12px;opacity:.6;letter-spacing:.06em;text-transform:uppercase}.seo-answer{font-size:1.12em}.seo-related li{margin-bottom:6px}.seo-cta{margin:32px 0;padding:22px;border:1px solid rgba(127,127,127,.25);border-radius:12px}</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">
+        <svg width="17" height="17" viewBox="0 0 100 100" aria-hidden="true"><g fill="white"><rect x="24" y="44" width="52" height="24" rx="9"/><rect x="32" y="32" width="36" height="18" rx="8"/><circle cx="36" cy="70" r="6"/><circle cx="64" cy="70" r="6"/></g></svg>
+      </span>
+      Metro Parking
+    </a>
+    <nav class="nav-links">
+      <a href="privacy.html">Privacy</a>
+      <a href="index.html">Home</a>
+    </nav>
+  </div>
+</header>
+
+
+<main><div class="wrap"><p class="seo-crumbs"><a href="/guides/">Guides</a> / <a href="/guides/active-permits-and-usage-tab/">Active Permits and Usage Tab</a></p>
+<h1>I registered guest parking for the wrong car. How do I fix it?</h1>
+<p class="seo-meta">Updated 2026-12-02</p>
+<p class="seo-answer">Cancel the permit for the wrong car, then register the right one. Find the registration in whatever list or portal your property's guest parking system gives you, cancel it so it does not use up guest time you need, and file a new one with the correct plate, start time and duration. If you cannot cancel it yourself, ask your leasing office or property management to correct the plate before the guest gets a ticket.</p>
+<h2>Why the wrong plate matters</h2>
+<p>A guest parking permit is tied to a license plate. If you picked the wrong vehicle, the car your guest is actually driving has no permit, and the car on the permit may not even be on the property.</p>
+<p>That mismatch is what gets a car flagged. The longer it sits, the bigger the chance of a warning or a ticket, so treat this as a two-minute fix and do it as soon as you spot it.</p>
+<p>There is a second reason to clean up. Many communities cap the guest hours you can use, and a permit for the wrong car can eat time you need for the right one. Cancelling it first leaves your allowance for the correct registration.</p>
+<h2>Fix it in Metro Parking: Usage tab, cancel, register again</h2>
+<p>Metro Parking is an iPhone app that is coming to the App Store. Its Usage tab lists all the parking at your address, so the mistake is easy to find and undo. Here is the whole fix:</p>
+<ul><li><strong>Open the Usage tab.</strong> Every permit at your address is listed there.</li><li><strong>Spot the wrong permit.</strong> Look for the plate or nickname of the car you picked by mistake. Check its status badge (active, upcoming or expired).</li><li><strong>Cancel it from the list.</strong> You can cancel a permit right from the list, with no need to dig through other screens. The <a href="/metro-parking/guides/active-permits-and-usage-tab/cancel-guest-parking-permit/">cancel guide</a> walks through it.</li><li><strong>Tap Register.</strong> Choose the right saved vehicle, then set the start time, duration and location. Your email and phone fill in automatically.</li><li><strong>Go back to the Usage tab.</strong> Confirm the new permit shows the right plate and the status you expect.</li></ul>
+<p>Do the cancel and the new registration back to back, so there is no gap where the guest's car has no permit.</p>
+<h2>Read the status badge before you cancel</h2>
+<p>Each permit carries a live badge, and it tells you how urgent the mistake is. The <a href="/metro-parking/guides/active-permits-and-usage-tab/permit-status-active-upcoming-expired/">status guide</a> covers each one in detail.</p>
+<ul><li><strong>Active:</strong> the permit is running right now for the wrong car. Cancel it and register the right one straight away.</li><li><strong>Upcoming:</strong> the permit starts later, so you have time. Cancel it and register again before the start time.</li><li><strong>Expired:</strong> the permit has already ended. There is nothing to fix going forward. If the wrong plate was on record for a stay your guest really made, talk to your property management.</li></ul>
+<h2>If the right car is not saved yet</h2>
+<p>Sometimes the wrong car got picked because the guest's car was never on file, and the nearest plate looked close enough. Add it before you register again.</p>
+<ul><li>Open Settings and add the vehicle's license plate.</li><li>Give it a nickname if you like, so it is easy to tell apart later.</li><li>Tap Register, pick that vehicle and choose a duration.</li></ul>
+<p>Your unit and parking passcode are entered once in Settings, so you do not need them again. The passcode comes from your property management or leasing office.</p>
+<h2>Keep it from happening again</h2>
+<ul><li><strong>Use nicknames.</strong> A label like "Mom's Civic" is harder to mix up than two similar plates.</li><li><strong>Read the vehicle before you tap.</strong> Registering is one tap, so the check is yours to make.</li><li><strong>Glance at month-to-date hours.</strong> Metro Parking shows hours for each vehicle, so a surprising number on the wrong plate is a clue that something was filed incorrectly.</li><li><strong>Plan ahead for big days.</strong> If several cars are coming, the <a href="/metro-parking/guides/active-permits-and-usage-tab/guest-parking-for-a-party/">party guide</a> helps you register each one correctly.</li></ul>
+<h2>When the app is not the whole answer</h2>
+<p>If the wrong car has already been ticketed or flagged, cancelling and re-registering will not undo that. Contact your leasing office or property management, since they run the guest parking rules at your community.</p>
+<p>To check what was filed earlier, see <a href="/metro-parking/guides/active-permits-and-usage-tab/see-past-guest-parking-history/">past guest parking history</a>. For questions about the app itself, email support@vritam.com through the <a href="/metro-parking/support.html">support page</a>.</p>
+<div class="seo-cta"><p><strong>Metro Parking</strong> registers guest parking at your community with one tap, shows every active permit and warns you before one expires. Coming to the App Store.</p><p><a href="/">Learn more</a></p></div>
+<h2>Frequently asked questions</h2>
+<h3>Can I change the plate on a permit instead of cancelling it?</h3><p>The fix is to cancel the permit from the Usage tab list and register again with the right saved plate. Because your plates are already saved, it takes two short steps.</p>
+<h3>Does registering again use another free registration?</h3><p>Registering again is a new registration. The first 3 registrations are free and Metro Parking Pro removes that limit, so if you are close to 3, check the vehicle before you tap.</p>
+<h3>How do I know the new registration worked?</h3><p>Open the Usage tab and look for the new permit with the right plate and an active or upcoming badge. The <a href="/metro-parking/guides/active-permits-and-usage-tab/check-guest-parking-registration-worked/">registration check guide</a> has more.</p>
+<h3>What if my guest&#x27;s car was ticketed before I fixed it?</h3><p>Talk to your leasing office or property management with the details of the stay. They decide how tickets are handled, and the fix in the app only affects permits from now on.</p>
+<h2>Related guides</h2><ul class="seo-related"><li><a href="/guides/active-permits-and-usage-tab/see-past-guest-parking-history/">How do I see past guest parking history?</a></li><li><a href="/guides/active-permits-and-usage-tab/cancel-guest-parking-permit/">How do I cancel a guest parking permit?</a></li><li><a href="/guides/active-permits-and-usage-tab/permit-status-active-upcoming-expired/">What do active, upcoming and expired parking permits mean?</a></li><li><a href="/guides/active-permits-and-usage-tab/guest-parking-for-a-party/">How do I handle guest parking for a party with several cars?</a></li><li><a href="/guides/one-tap-guest-registration/how-long-to-register-guest-parking/">How long should I register guest parking for?</a></li><li><a href="/guides/one-tap-guest-registration/guest-parking-dinner-guest-tonight/">How do I set up guest parking for a dinner guest tonight?</a></li></ul></div></main>
+
+
+<footer>
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+    <p>&copy; <span id="y"></span> Metro Parking. Not affiliated with Apple Inc.</p>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

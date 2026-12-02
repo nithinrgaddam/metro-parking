@@ -12,6 +12,7 @@
 - [How do I handle guest parking for a party with several cars?](https://nithinrgaddam.github.io/metro-parking/guides/active-permits-and-usage-tab/guest-parking-for-a-party/): Register each guest car, then watch every permit and its active, upcoming or expired status in one list. Here is how a host does it.
 - [How do I know my guest parking registration worked?](https://nithinrgaddam.github.io/metro-parking/guides/active-permits-and-usage-tab/check-guest-parking-registration-worked/): Check that your guest parking registration worked: find the permit in your Usage tab, read its status badge, and email support if it looks wrong.
 - [How do I see past guest parking history?](https://nithinrgaddam.github.io/metro-parking/guides/active-permits-and-usage-tab/see-past-guest-parking-history/): Look back at past guest parking at your address. Learn where permit history lives and how to read expired permits by their status badge.
+- [I registered guest parking for the wrong car. How do I fix it?](https://nithinrgaddam.github.io/metro-parking/guides/active-permits-and-usage-tab/registered-guest-parking-wrong-car/): Picked the wrong vehicle for a guest parking permit? Find it in the Usage tab, cancel it from the list, then register again with the right plate.
 
 ### Expiration Reminders and Calendar Alarms
 
