@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<base href="/metro-parking/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230A84FF'/><g fill='white'><rect x='24' y='44' width='52' height='24' rx='9'/><rect x='32' y='32' width='36' height='18' rx='8'/><circle cx='36' cy='70' r='6'/><circle cx='64' cy='70' r='6'/></g></svg>">
+<style>
+  :root{
+    --blue:#0A84FF; --ink:#0B0B0C; --muted:#6E6E73; --line:#E5E5EA;
+    --bg:#FFFFFF; --bg-soft:#F5F5F7; --card:#FFFFFF; --radius:18px;
+    --ui:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --ink:#F5F5F7; --muted:#98989D; --line:#2C2C2E; --bg:#000000; --bg-soft:#121214; --card:#1C1C1E; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--ui);background:var(--bg);color:var(--ink);line-height:1.65;
+       -webkit-font-smoothing:antialiased}
+  a{color:var(--blue);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);
+         backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);
+         border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:56px;max-width:1080px;
+       margin:0 auto;padding:0 20px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--ink);font-size:17px}
+  .brand:hover{text-decoration:none}
+  .mark{width:28px;height:28px;border-radius:8px;background:var(--blue);display:grid;place-items:center;flex:none}
+  .nav-links{display:flex;gap:22px;font-size:15px} .nav-links a{color:var(--muted)}
+  main{padding:48px 0 20px}
+  h1{font-size:clamp(28px,5vw,40px);letter-spacing:-.025em;margin:0 0 10px;font-weight:700}
+  .lede{color:var(--muted);font-size:17px;margin:0 0 30px}
+  h2{font-size:19px;font-weight:600;margin:38px 0 12px;letter-spacing:-.01em}
+  p,li{color:var(--muted);font-size:16px}
+  strong{color:var(--ink);font-weight:600}
+  .contact{background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+  .contact p{margin:0}
+  .faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+  details{border-bottom:1px solid var(--line)}
+  details:last-child{border-bottom:none}
+  summary{cursor:pointer;padding:17px 20px;font-weight:600;font-size:16px;color:var(--ink);
+          list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--muted);font-weight:400;font-size:20px;flex:none;line-height:1}
+  details[open] summary::after{content:"\2212"}
+  details p{margin:0;padding:0 20px 18px}
+  footer{padding:40px 0;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:14px;
+         margin-top:44px}
+  .foot-links{display:flex;gap:22px;justify-content:center;margin-bottom:12px;flex-wrap:wrap}
+  :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+</style>
+<title>My guest keeps overstaying their parking permit - Metro Parking</title>
+<meta name="description" content="A reminder or calendar alarm at the exact expiration time gives you a nudge to pass on to a guest before their parking permit runs out.">
+<link rel="canonical" href="https://nithinrgaddam.github.io/metro-parking/guides/expiration-reminders-and-calendar-alarms/guest-overstaying-parking-permit/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Metro Parking">
+<meta property="og:title" content="My guest keeps overstaying their parking permit - Metro Parking">
+<meta property="og:description" content="A reminder or calendar alarm at the exact expiration time gives you a nudge to pass on to a guest before their parking permit runs out.">
+<meta property="og:url" content="https://nithinrgaddam.github.io/metro-parking/guides/expiration-reminders-and-calendar-alarms/guest-overstaying-parking-permit/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://nithinrgaddam.github.io/metro-parking/guides/expiration-reminders-and-calendar-alarms/guest-overstaying-parking-permit/#article",
+   "headline": "My guest keeps overstaying their parking permit. What can I do?",
+   "description": "A reminder or calendar alarm at the exact expiration time gives you a nudge to pass on to a guest before their parking permit runs out.",
+   "url": "https://nithinrgaddam.github.io/metro-parking/guides/expiration-reminders-and-calendar-alarms/guest-overstaying-parking-permit/",
+   "mainEntityOfPage": "https://nithinrgaddam.github.io/metro-parking/guides/expiration-reminders-and-calendar-alarms/guest-overstaying-parking-permit/",
+   "datePublished": "2026-12-03",
+   "dateModified": "2026-12-03",
+   "author": {
+    "@type": "Organization",
+    "name": "Metro Parking",
+    "url": "https://nithinrgaddam.github.io/metro-parking/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Metro Parking",
+    "url": "https://nithinrgaddam.github.io/metro-parking/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Will the app stop my guest from overstaying?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It gives you a reminder before the permit expires and a calendar alarm at the exact expiration time, so you can nudge your guest. It does not move the car, extend the permit or block anything."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does my guest get the reminder?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The reminder notifies you. Passing it on, usually with a quick text, is your step."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need Pro for reminders and calendar alarms?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Reminders and calendar alarms are listed among the Pro inclusions, along with unlimited registrations. Pro is monthly or yearly, and you can cancel any time in iOS Settings under your name, then Subscriptions."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should I do if my guest overstays anyway?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Contact them right away and ask them to move the car. Then check your community's rules, or ask your property management or leasing office, about what happens after a permit expires."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "My guest left early. Can I end the permit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You can cancel a permit right from the list in the Usage tab."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Metro Parking",
+     "item": "https://nithinrgaddam.github.io/metro-parking/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://nithinrgaddam.github.io/metro-parking/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Expiration Reminders and Calendar Alarms",
+     "item": "https://nithinrgaddam.github.io/metro-parking/guides/expiration-reminders-and-calendar-alarms/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "My guest keeps overstaying their parking permit. What can I do?"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>.seo-crumbs{font-size:13px;opacity:.7;margin-bottom:12px}.seo-crumbs a{text-decoration:underline;text-underline-offset:3px}.seo-meta{font-size:12px;opacity:.6;letter-spacing:.06em;text-transform:uppercase}.seo-answer{font-size:1.12em}.seo-related li{margin-bottom:6px}.seo-cta{margin:32px 0;padding:22px;border:1px solid rgba(127,127,127,.25);border-radius:12px}</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">
+        <svg width="17" height="17" viewBox="0 0 100 100" aria-hidden="true"><g fill="white"><rect x="24" y="44" width="52" height="24" rx="9"/><rect x="32" y="32" width="36" height="18" rx="8"/><circle cx="36" cy="70" r="6"/><circle cx="64" cy="70" r="6"/></g></svg>
+      </span>
+      Metro Parking
+    </a>
+    <nav class="nav-links">
+      <a href="privacy.html">Privacy</a>
+      <a href="index.html">Home</a>
+    </nav>
+  </div>
+</header>
+
+
+<main><div class="wrap"><p class="seo-crumbs"><a href="/guides/">Guides</a> / <a href="/guides/expiration-reminders-and-calendar-alarms/">Expiration Reminders and Calendar Alarms</a></p>
+<h1>My guest keeps overstaying their parking permit. What can I do?</h1>
+<p class="seo-meta">Updated 2026-12-03</p>
+<p class="seo-answer">Tell your guest the exact end time before they park, then set a reminder or alarm for a little before that time so you can text them while they can still act. Pick a visit length with some slack, and check your community's rules on extending or registering again. A reminder cannot move a car, but it turns a surprise into a nudge you can pass on.</p>
+<h2>Why guests overstay a permit</h2>
+<p>Most overstays are not rudeness. A visit runs long, dinner turns into a movie, and nobody checks the clock. The permit end time lives with you, not with your guest, so they have no reason to think about it.</p>
+<p>That points to the fix. The person who knows the end time needs a nudge, so they can pass it on while the guest can still do something about it.</p>
+<h2>How an expiration reminder gives you something to pass on</h2>
+<p><a href="/metro-parking/">Metro Parking</a> is an iPhone app for registering guest parking at your community. Reminders and calendar alarms are Pro inclusions. They notify you, not your guest, which is the point: you get a heads up and you decide what to say.</p>
+<ul><li>Register the guest vehicle: choose the vehicle, a start time, a duration and a location.</li><li>With Pro, you get a reminder before the permit expires, and a calendar alarm at the exact expiration time if you prefer alarms.</li><li>When it goes off, send your guest a short text, like: Your parking ends soon, can you move the car?</li><li>If they need more time, deal with it then, not after the permit has already expired.</li></ul>
+<p>The text is the part that works. The reminder just makes sure you remember to send it.</p>
+<h2>Reminder or calendar alarm: which one to use</h2>
+<p>A reminder arrives before the permit expires. It suits a plan like: heads up now, text the guest, done. A calendar alarm fires at the exact expiration time, which suits people who live by alarms and want a firm line in their day.</p>
+<p>Keep one thing in mind. The alarm goes off when the permit runs out, so it is a last call. If your guest tends to lose track of time, lean on the earlier reminder and treat the alarm as your backup.</p>
+<p>For more on each option, see <a href="/metro-parking/guides/expiration-reminders-and-calendar-alarms/reminder-before-guest-parking-expires/">how to get a reminder before guest parking expires</a> and <a href="/metro-parking/guides/expiration-reminders-and-calendar-alarms/calendar-alarm-for-parking-expiration/">whether to use a calendar alarm for parking expiration</a>.</p>
+<h2>What a reminder will not do</h2>
+<p>Reminders and alarms are a nudge, not a lock. The app does not stop a guest from staying past the end time, does not extend a permit for you, and does not block a registration that goes over your community's limit.</p>
+<p>What happens to a car after a permit expires is up to your property. If a guest keeps overstaying, check your community's rules, or ask your property management or leasing office what the next step is.</p>
+<h3>Two things in the app that help you keep track</h3>
+<ul><li><strong>Usage tab:</strong> shows all parking at your address, with a live badge for each permit: active, upcoming or expired. You can cancel a permit right from the list, handy when a guest leaves early.</li><li><strong>Monthly hours tracking:</strong> shows month-to-date parking hours for each vehicle, so you can see where you stand against your community's limit if long stays are adding up.</li></ul>
+<h2>Habits that make the nudge work</h2>
+<ul><li>Give your guest the end time when you register, not when it is almost over.</li><li>Choose a duration with some slack for how long the visit really runs.</li><li>Forward the reminder as a text. Do not just hope they notice.</li><li>Keep your regular guests' plates saved, with a nickname if you like, so you can pick the right vehicle quickly and set the right duration.</li><li>On long visits, glance at the Usage tab to see whether the permit is still active.</li></ul>
+<h2>What you need to get started</h2>
+<p>Metro Parking is coming to the App Store, for iPhone. You sign in with Apple, add your unit and your parking passcode, and save a plate. The passcode comes from your property management or leasing office, not from the app. Permits are filed with your property's guest parking system.</p>
+<p>The first 3 registrations are free. Pro removes that limit and includes reminders and calendar alarms, billed monthly or yearly through the App Store. You can read <a href="/metro-parking/guides/expiration-reminders-and-calendar-alarms/guest-parking-app-subscription-includes/">what a guest parking app subscription includes</a> before you decide.</p>
+<div class="seo-cta"><p><strong>Metro Parking</strong> registers guest parking at your community with one tap, shows every active permit and warns you before one expires. Coming to the App Store.</p><p><a href="/">Learn more</a></p></div>
+<h2>Frequently asked questions</h2>
+<h3>Will the app stop my guest from overstaying?</h3><p>No. It gives you a reminder before the permit expires and a calendar alarm at the exact expiration time, so you can nudge your guest. It does not move the car, extend the permit or block anything.</p>
+<h3>Does my guest get the reminder?</h3><p>The reminder notifies you. Passing it on, usually with a quick text, is your step.</p>
+<h3>Do I need Pro for reminders and calendar alarms?</h3><p>Reminders and calendar alarms are listed among the Pro inclusions, along with unlimited registrations. Pro is monthly or yearly, and you can cancel any time in iOS Settings under your name, then Subscriptions.</p>
+<h3>What should I do if my guest overstays anyway?</h3><p>Contact them right away and ask them to move the car. Then check your community's rules, or ask your property management or leasing office, about what happens after a permit expires.</p>
+<h3>My guest left early. Can I end the permit?</h3><p>Yes. You can cancel a permit right from the list in the Usage tab.</p>
+<h2>Related guides</h2><ul class="seo-related"><li><a href="/guides/expiration-reminders-and-calendar-alarms/reminder-before-guest-parking-expires/">How do I get a reminder before guest parking expires?</a></li><li><a href="/guides/expiration-reminders-and-calendar-alarms/calendar-alarm-for-parking-expiration/">Should I use a calendar alarm for parking expiration?</a></li><li><a href="/guides/expiration-reminders-and-calendar-alarms/guest-parking-app-subscription-includes/">What does a guest parking app subscription include?</a></li><li><a href="/guides/active-permits-and-usage-tab/see-past-guest-parking-history/">How do I see past guest parking history?</a></li><li><a href="/guides/active-permits-and-usage-tab/registered-guest-parking-wrong-car/">I registered guest parking for the wrong car. How do I fix it?</a></li></ul></div></main>
+
+
+<footer>
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+    <p>&copy; <span id="y"></span> Metro Parking. Not affiliated with Apple Inc.</p>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
