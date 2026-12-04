@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<base href="/metro-parking/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230A84FF'/><g fill='white'><rect x='24' y='44' width='52' height='24' rx='9'/><rect x='32' y='32' width='36' height='18' rx='8'/><circle cx='36' cy='70' r='6'/><circle cx='64' cy='70' r='6'/></g></svg>">
+<style>
+  :root{
+    --blue:#0A84FF; --ink:#0B0B0C; --muted:#6E6E73; --line:#E5E5EA;
+    --bg:#FFFFFF; --bg-soft:#F5F5F7; --card:#FFFFFF; --radius:18px;
+    --ui:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --ink:#F5F5F7; --muted:#98989D; --line:#2C2C2E; --bg:#000000; --bg-soft:#121214; --card:#1C1C1E; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--ui);background:var(--bg);color:var(--ink);line-height:1.65;
+       -webkit-font-smoothing:antialiased}
+  a{color:var(--blue);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);
+         backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);
+         border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:56px;max-width:1080px;
+       margin:0 auto;padding:0 20px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--ink);font-size:17px}
+  .brand:hover{text-decoration:none}
+  .mark{width:28px;height:28px;border-radius:8px;background:var(--blue);display:grid;place-items:center;flex:none}
+  .nav-links{display:flex;gap:22px;font-size:15px} .nav-links a{color:var(--muted)}
+  main{padding:48px 0 20px}
+  h1{font-size:clamp(28px,5vw,40px);letter-spacing:-.025em;margin:0 0 10px;font-weight:700}
+  .lede{color:var(--muted);font-size:17px;margin:0 0 30px}
+  h2{font-size:19px;font-weight:600;margin:38px 0 12px;letter-spacing:-.01em}
+  p,li{color:var(--muted);font-size:16px}
+  strong{color:var(--ink);font-weight:600}
+  .contact{background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+  .contact p{margin:0}
+  .faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+  details{border-bottom:1px solid var(--line)}
+  details:last-child{border-bottom:none}
+  summary{cursor:pointer;padding:17px 20px;font-weight:600;font-size:16px;color:var(--ink);
+          list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--muted);font-weight:400;font-size:20px;flex:none;line-height:1}
+  details[open] summary::after{content:"\2212"}
+  details p{margin:0;padding:0 20px 18px}
+  footer{padding:40px 0;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:14px;
+         margin-top:44px}
+  .foot-links{display:flex;gap:22px;justify-content:center;margin-bottom:12px;flex-wrap:wrap}
+  :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+</style>
+<title>What happens when a guest parking permit expires - Metro Parking</title>
+<meta name="description" content="A guest parking permit ends at its set time and is not extended on its own. See what the expired status means and how a reminder gives you time to act.">
+<link rel="canonical" href="https://nithinrgaddam.github.io/metro-parking/guides/expiration-reminders-and-calendar-alarms/what-happens-when-guest-permit-expires/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Metro Parking">
+<meta property="og:title" content="What happens when a guest parking permit expires - Metro Parking">
+<meta property="og:description" content="A guest parking permit ends at its set time and is not extended on its own. See what the expired status means and how a reminder gives you time to act.">
+<meta property="og:url" content="https://nithinrgaddam.github.io/metro-parking/guides/expiration-reminders-and-calendar-alarms/what-happens-when-guest-permit-expires/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://nithinrgaddam.github.io/metro-parking/guides/expiration-reminders-and-calendar-alarms/what-happens-when-guest-permit-expires/#article",
+   "headline": "What happens when a guest parking permit expires?",
+   "description": "A guest parking permit ends at its set time and is not extended on its own. See what the expired status means and how a reminder gives you time to act.",
+   "url": "https://nithinrgaddam.github.io/metro-parking/guides/expiration-reminders-and-calendar-alarms/what-happens-when-guest-permit-expires/",
+   "mainEntityOfPage": "https://nithinrgaddam.github.io/metro-parking/guides/expiration-reminders-and-calendar-alarms/what-happens-when-guest-permit-expires/",
+   "datePublished": "2026-12-04",
+   "dateModified": "2026-12-04",
+   "author": {
+    "@type": "Organization",
+    "name": "Metro Parking",
+    "url": "https://nithinrgaddam.github.io/metro-parking/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Metro Parking",
+    "url": "https://nithinrgaddam.github.io/metro-parking/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does Metro Parking extend a guest permit automatically?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. When the end time passes, the permit shows as expired in the Usage tab. If your guest needs more time, you register a new permit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will I see an expired permit in the app?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The Usage tab shows all parking at your address, and each permit has a live badge that reads active, upcoming or expired."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I get an alert at the exact moment a permit ends?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Metro Parking can drop a calendar alarm at the exact expiration time, and it can also notify you before the permit expires. Both are part of Metro Parking Pro."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will my guest be fined or towed if the permit expires?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "That depends entirely on your community. The app does not set or enforce those rules, so ask your leasing office or property management what happens after a permit ends."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I cancel a permit before it expires?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You can cancel a permit right from the list in the Usage tab, which is handy if the visit ends early."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Metro Parking",
+     "item": "https://nithinrgaddam.github.io/metro-parking/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://nithinrgaddam.github.io/metro-parking/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Expiration Reminders and Calendar Alarms",
+     "item": "https://nithinrgaddam.github.io/metro-parking/guides/expiration-reminders-and-calendar-alarms/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "What happens when a guest parking permit expires?"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>.seo-crumbs{font-size:13px;opacity:.7;margin-bottom:12px}.seo-crumbs a{text-decoration:underline;text-underline-offset:3px}.seo-meta{font-size:12px;opacity:.6;letter-spacing:.06em;text-transform:uppercase}.seo-answer{font-size:1.12em}.seo-related li{margin-bottom:6px}.seo-cta{margin:32px 0;padding:22px;border:1px solid rgba(127,127,127,.25);border-radius:12px}</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">
+        <svg width="17" height="17" viewBox="0 0 100 100" aria-hidden="true"><g fill="white"><rect x="24" y="44" width="52" height="24" rx="9"/><rect x="32" y="32" width="36" height="18" rx="8"/><circle cx="36" cy="70" r="6"/><circle cx="64" cy="70" r="6"/></g></svg>
+      </span>
+      Metro Parking
+    </a>
+    <nav class="nav-links">
+      <a href="privacy.html">Privacy</a>
+      <a href="index.html">Home</a>
+    </nav>
+  </div>
+</header>
+
+
+<main><div class="wrap"><p class="seo-crumbs"><a href="/guides/">Guides</a> / <a href="/guides/expiration-reminders-and-calendar-alarms/">Expiration Reminders and Calendar Alarms</a></p>
+<h1>What happens when a guest parking permit expires?</h1>
+<p class="seo-meta">Updated 2026-12-04</p>
+<p class="seo-answer">A guest parking permit stops being valid at its end time. Nothing extends it on its own, so a car still parked after that point may no longer count as registered. What follows, such as a warning, a fine or a tow, depends on your community's rules. Ask your property office, and register a new permit or move the car before the time runs out.</p>
+<h2>What happens the moment the permit runs out</h2>
+<p>A guest permit is valid for the start time and duration it was filed with. When that window closes, the permit is over and the car is no longer registered as a guest.</p>
+<p>In Metro Parking, the permit's badge in the Usage tab changes to <strong>expired</strong>. The app does not extend it and does not renew it for you. If your guest needs more time, you register another permit.</p>
+<h2>How an expired permit looks in the Usage tab</h2>
+<p>The Usage tab lists all parking at your address. Each permit carries a live status badge:</p>
+<ul><li><strong>Upcoming</strong> - the start time has not arrived yet.</li><li><strong>Active</strong> - the permit is in effect right now.</li><li><strong>Expired</strong> - the end time has passed.</li></ul>
+<p>You can cancel a permit right from the list. If a visit ends early, you do not have to wait for the clock to run out.</p>
+<p>The app also shows month-to-date parking hours for each vehicle. That helps you see where you stand against your community's limit before you add more time.</p>
+<h2>Why a reminder before the end gives you time to act</h2>
+<p>An expired badge tells you what has already happened. A reminder gives you a chance to do something about it first.</p>
+<p>Metro Parking can notify you before a permit expires. It can also drop a calendar alarm at the exact expiration time, which suits people who run their day off alarms. Reminders and calendar alarms are included in Metro Parking Pro, which also removes the limit of 3 free registrations.</p>
+<p>To set one up, read <a href="/metro-parking/guides/expiration-reminders-and-calendar-alarms/reminder-before-guest-parking-expires/">How do I get a reminder before guest parking expires?</a>. Not sure which style fits you? See <a href="/metro-parking/guides/expiration-reminders-and-calendar-alarms/calendar-alarm-for-parking-expiration/">Should I use a calendar alarm for parking expiration?</a>.</p>
+<h2>What to do when the reminder arrives</h2>
+<ul><li>Check whether your guest is still there and still planning to stay.</li><li>If they are leaving, move the car before the end time, or let the permit run out.</li><li>If they are staying, register a new permit: pick the vehicle, a start time, a duration and a location.</li><li>If your community limits guest time, look at the month-to-date hours before you add more.</li><li>If the visit ended early, cancel the permit from the Usage tab.</li></ul>
+<p>A new permit is a new registration, so it counts toward your 3 free registrations if you are not on Pro.</p>
+<h2>What stays with your community</h2>
+<p>Metro Parking files the permit with your property's guest parking system and keeps track of the time. It does not set the rules. How long a guest can stay, whether back-to-back permits are allowed, and what happens to a car parked after its permit ends are all decisions your property makes.</p>
+<p>The app does not guarantee a guest will never overstay, and it does not block a registration that goes over your community's limit. When in doubt, ask your leasing office or property management before the visit. They also give you the parking passcode you need. Metro Parking does not issue passcodes.</p>
+<p>If a guest keeps running past the end time, read <a href="/metro-parking/guides/expiration-reminders-and-calendar-alarms/guest-overstaying-parking-permit/">My guest keeps overstaying their parking permit. What can I do?</a>. For questions about the app itself, use the <a href="/metro-parking/support.html">support page</a>.</p>
+<div class="seo-cta"><p><strong>Metro Parking</strong> registers guest parking at your community with one tap, shows every active permit and warns you before one expires. Coming to the App Store.</p><p><a href="/">Learn more</a></p></div>
+<h2>Frequently asked questions</h2>
+<h3>Does Metro Parking extend a guest permit automatically?</h3><p>No. When the end time passes, the permit shows as expired in the Usage tab. If your guest needs more time, you register a new permit.</p>
+<h3>Will I see an expired permit in the app?</h3><p>Yes. The Usage tab shows all parking at your address, and each permit has a live badge that reads active, upcoming or expired.</p>
+<h3>Can I get an alert at the exact moment a permit ends?</h3><p>Yes. Metro Parking can drop a calendar alarm at the exact expiration time, and it can also notify you before the permit expires. Both are part of Metro Parking Pro.</p>
+<h3>Will my guest be fined or towed if the permit expires?</h3><p>That depends entirely on your community. The app does not set or enforce those rules, so ask your leasing office or property management what happens after a permit ends.</p>
+<h3>Can I cancel a permit before it expires?</h3><p>Yes. You can cancel a permit right from the list in the Usage tab, which is handy if the visit ends early.</p>
+<h2>Related guides</h2><ul class="seo-related"><li><a href="/guides/expiration-reminders-and-calendar-alarms/guest-overstaying-parking-permit/">My guest keeps overstaying their parking permit. What can I do?</a></li><li><a href="/guides/expiration-reminders-and-calendar-alarms/reminder-before-guest-parking-expires/">How do I get a reminder before guest parking expires?</a></li><li><a href="/guides/expiration-reminders-and-calendar-alarms/calendar-alarm-for-parking-expiration/">Should I use a calendar alarm for parking expiration?</a></li><li><a href="/guides/expiration-reminders-and-calendar-alarms/guest-parking-app-subscription-includes/">What does a guest parking app subscription include?</a></li><li><a href="/guides/active-permits-and-usage-tab/see-past-guest-parking-history/">How do I see past guest parking history?</a></li><li><a href="/guides/active-permits-and-usage-tab/registered-guest-parking-wrong-car/">I registered guest parking for the wrong car. How do I fix it?</a></li></ul></div></main>
+
+
+<footer>
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+    <p>&copy; <span id="y"></span> Metro Parking. Not affiliated with Apple Inc.</p>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

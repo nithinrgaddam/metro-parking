@@ -20,6 +20,7 @@
 - [Should I use a calendar alarm for parking expiration?](https://nithinrgaddam.github.io/metro-parking/guides/expiration-reminders-and-calendar-alarms/calendar-alarm-for-parking-expiration/): Compare a heads-up notification with an alarm at the exact expiration time for guest parking permits, and pick the style that suits you.
 - [What does a guest parking app subscription include?](https://nithinrgaddam.github.io/metro-parking/guides/expiration-reminders-and-calendar-alarms/guest-parking-app-subscription-includes/): What a guest parking subscription usually adds, and what Metro Parking Pro includes next to the first 3 free registrations.
 - [My guest keeps overstaying their parking permit. What can I do?](https://nithinrgaddam.github.io/metro-parking/guides/expiration-reminders-and-calendar-alarms/guest-overstaying-parking-permit/): A reminder or calendar alarm at the exact expiration time gives you a nudge to pass on to a guest before their parking permit runs out.
+- [What happens when a guest parking permit expires?](https://nithinrgaddam.github.io/metro-parking/guides/expiration-reminders-and-calendar-alarms/what-happens-when-guest-permit-expires/): A guest parking permit ends at its set time and is not extended on its own. See what the expired status means and how a reminder gives you time to act.
 
 ### Monthly Hours Tracking
 
