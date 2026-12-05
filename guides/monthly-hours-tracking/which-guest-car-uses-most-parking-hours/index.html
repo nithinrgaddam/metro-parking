@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<base href="/metro-parking/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230A84FF'/><g fill='white'><rect x='24' y='44' width='52' height='24' rx='9'/><rect x='32' y='32' width='36' height='18' rx='8'/><circle cx='36' cy='70' r='6'/><circle cx='64' cy='70' r='6'/></g></svg>">
+<style>
+  :root{
+    --blue:#0A84FF; --ink:#0B0B0C; --muted:#6E6E73; --line:#E5E5EA;
+    --bg:#FFFFFF; --bg-soft:#F5F5F7; --card:#FFFFFF; --radius:18px;
+    --ui:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --ink:#F5F5F7; --muted:#98989D; --line:#2C2C2E; --bg:#000000; --bg-soft:#121214; --card:#1C1C1E; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--ui);background:var(--bg);color:var(--ink);line-height:1.65;
+       -webkit-font-smoothing:antialiased}
+  a{color:var(--blue);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);
+         backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);
+         border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:56px;max-width:1080px;
+       margin:0 auto;padding:0 20px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--ink);font-size:17px}
+  .brand:hover{text-decoration:none}
+  .mark{width:28px;height:28px;border-radius:8px;background:var(--blue);display:grid;place-items:center;flex:none}
+  .nav-links{display:flex;gap:22px;font-size:15px} .nav-links a{color:var(--muted)}
+  main{padding:48px 0 20px}
+  h1{font-size:clamp(28px,5vw,40px);letter-spacing:-.025em;margin:0 0 10px;font-weight:700}
+  .lede{color:var(--muted);font-size:17px;margin:0 0 30px}
+  h2{font-size:19px;font-weight:600;margin:38px 0 12px;letter-spacing:-.01em}
+  p,li{color:var(--muted);font-size:16px}
+  strong{color:var(--ink);font-weight:600}
+  .contact{background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+  .contact p{margin:0}
+  .faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+  details{border-bottom:1px solid var(--line)}
+  details:last-child{border-bottom:none}
+  summary{cursor:pointer;padding:17px 20px;font-weight:600;font-size:16px;color:var(--ink);
+          list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--muted);font-weight:400;font-size:20px;flex:none;line-height:1}
+  details[open] summary::after{content:"\2212"}
+  details p{margin:0;padding:0 20px 18px}
+  footer{padding:40px 0;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:14px;
+         margin-top:44px}
+  .foot-links{display:flex;gap:22px;justify-content:center;margin-bottom:12px;flex-wrap:wrap}
+  :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+</style>
+<title>Which guest car is using up my parking hours? - Metro Parking</title>
+<meta name="description" content="See which guest plate has used the most hours this month, add up each car&#x27;s time, and plan the rest of the month under your community&#x27;s limit.">
+<link rel="canonical" href="https://nithinrgaddam.github.io/metro-parking/guides/monthly-hours-tracking/which-guest-car-uses-most-parking-hours/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Metro Parking">
+<meta property="og:title" content="Which guest car is using up my parking hours? - Metro Parking">
+<meta property="og:description" content="See which guest plate has used the most hours this month, add up each car&#x27;s time, and plan the rest of the month under your community&#x27;s limit.">
+<meta property="og:url" content="https://nithinrgaddam.github.io/metro-parking/guides/monthly-hours-tracking/which-guest-car-uses-most-parking-hours/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://nithinrgaddam.github.io/metro-parking/guides/monthly-hours-tracking/which-guest-car-uses-most-parking-hours/#article",
+   "headline": "Which guest car is using up my parking hours?",
+   "description": "See which guest plate has used the most hours this month, add up each car's time, and plan the rest of the month under your community's limit.",
+   "url": "https://nithinrgaddam.github.io/metro-parking/guides/monthly-hours-tracking/which-guest-car-uses-most-parking-hours/",
+   "mainEntityOfPage": "https://nithinrgaddam.github.io/metro-parking/guides/monthly-hours-tracking/which-guest-car-uses-most-parking-hours/",
+   "datePublished": "2026-12-05",
+   "dateModified": "2026-12-05",
+   "author": {
+    "@type": "Organization",
+    "name": "Metro Parking",
+    "url": "https://nithinrgaddam.github.io/metro-parking/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Metro Parking",
+    "url": "https://nithinrgaddam.github.io/metro-parking/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does the hours view show each car or just one total?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It shows month-to-date hours for each vehicle you have saved. That is what lets you see which plate is using the most."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where do I find my community's monthly limit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ask your property management or leasing office, or check your lease and parking rules. The limit is set by your community, not by the app."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I get hours back by cancelling a permit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can cancel a permit from the list on the Usage tab. Whether your community counts a cancelled permit's hours is a rule to confirm with your leasing office."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will Metro Parking stop me from going over the limit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It shows your hours so you can plan, and Pro adds expiration reminders and calendar alarms. It does not block registrations."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I download Metro Parking today?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is coming to the App Store and is made for iPhone. Questions can go to support@vritam.com."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Metro Parking",
+     "item": "https://nithinrgaddam.github.io/metro-parking/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://nithinrgaddam.github.io/metro-parking/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Monthly Hours Tracking",
+     "item": "https://nithinrgaddam.github.io/metro-parking/guides/monthly-hours-tracking/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Which guest car is using up my parking hours?"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>.seo-crumbs{font-size:13px;opacity:.7;margin-bottom:12px}.seo-crumbs a{text-decoration:underline;text-underline-offset:3px}.seo-meta{font-size:12px;opacity:.6;letter-spacing:.06em;text-transform:uppercase}.seo-answer{font-size:1.12em}.seo-related li{margin-bottom:6px}.seo-cta{margin:32px 0;padding:22px;border:1px solid rgba(127,127,127,.25);border-radius:12px}</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">
+        <svg width="17" height="17" viewBox="0 0 100 100" aria-hidden="true"><g fill="white"><rect x="24" y="44" width="52" height="24" rx="9"/><rect x="32" y="32" width="36" height="18" rx="8"/><circle cx="36" cy="70" r="6"/><circle cx="64" cy="70" r="6"/></g></svg>
+      </span>
+      Metro Parking
+    </a>
+    <nav class="nav-links">
+      <a href="privacy.html">Privacy</a>
+      <a href="index.html">Home</a>
+    </nav>
+  </div>
+</header>
+
+
+<main><div class="wrap"><p class="seo-crumbs"><a href="/guides/">Guides</a> / <a href="/guides/monthly-hours-tracking/">Monthly Hours Tracking</a></p>
+<h1>Which guest car is using up my parking hours?</h1>
+<p class="seo-meta">Updated 2026-12-05</p>
+<p class="seo-answer">Add up the permitted hours for each guest license plate since the first of the month. The plate with the biggest total is the one using up your allowance. Compare each total to your community's monthly limit, subtract the sum from the limit, and spread what is left across the days remaining. Long overnight stays and repeat visits are usually the cause.</p>
+<h2>How to find the plate that is using the most hours</h2>
+<p>A guest limit is almost always shared across everyone who visits you. So the question is not how many hours you have used, but which plate is behind them. You can work it out in a few minutes.</p>
+<ul><li>List every guest permit since the first of the month. Your property's guest parking portal, your confirmation emails or your own notes will have them.</li><li>Write down the plate, the start time and the duration for each permit.</li><li>Group the permits by plate and add up the hours for each one.</li><li>Rank the plates from most hours to fewest. The top of that list is your answer.</li><li>Add all the totals together and compare that sum to your community's monthly limit.</li></ul>
+<p>Do this once mid-month rather than at the end. By the time the month closes, the hours are already spent and there is nothing left to adjust.</p>
+<h2>Why one guest car often uses more than you expect</h2>
+<p>The usual suspect is not the guest who visits most often. It is the guest who stays longest per visit. A few common patterns:</p>
+<ul><li><strong>Overnight stays.</strong> One night can cost ten or more hours in a single permit, which is more than several short dinner visits combined.</li><li><strong>Rounding up.</strong> Picking a long duration just to be safe means the permit covers hours your guest never uses.</li><li><strong>Back-to-back permits.</strong> Re-registering the same plate right after a permit ends adds up quickly across a month.</li><li><strong>A regular visitor.</strong> A family member or helper who comes weekly can quietly become your biggest total.</li></ul>
+<p>How your community counts hours is its own rule. Some count the time a permit covers and some count time actually used. Your leasing office can tell you which one applies to you, and that tells you whether picking shorter durations will really save hours.</p>
+<h2>Letting Metro Parking show you the numbers</h2>
+<p>Doing the adding by hand works, but it is easy to lose track. Metro Parking shows <strong>month-to-date parking hours for each vehicle</strong>, so the plate that is eating into your limit is visible without a spreadsheet.</p>
+<p>It helps to set it up with your guests in mind:</p>
+<ul><li>Save every plate you register, and give each one a nickname, such as the person's name. A list of nicknames is easier to read than a list of plates.</li><li>Pick the right vehicle each time you register, so the hours land on the correct plate.</li><li>Open the Usage tab to see all parking at your address. Each permit has a live badge: active, upcoming or expired.</li><li>Cancel a permit from the list if a guest leaves earlier than planned.</li></ul>
+<p>Metro Parking needs a parking passcode from your property management or leasing office, since it does not issue passcodes. It is an iPhone app and is coming to the App Store.</p>
+<h2>Planning the rest of the month</h2>
+<p>Once you know which plate is the heavy one, the plan is simple arithmetic.</p>
+<ul><li>Subtract hours used so far from your community's limit. That is what you have left.</li><li>Divide what is left by the days remaining to get a rough daily budget.</li><li>Hold back a few hours as a buffer for an unplanned visit.</li><li>Ask your heavy-use guest to pick a shorter stay or visit by day instead of staying overnight.</li></ul>
+<p>If you are hosting someone for a whole week, plan that first, because it will take the biggest share. See <a href="/metro-parking/guides/monthly-hours-tracking/plan-guest-parking-for-a-week-long-visit/">how to plan guest parking for a week-long visit</a>. For a wider look at staying under the cap, read <a href="/metro-parking/guides/monthly-hours-tracking/avoid-going-over-guest-parking-hour-limit/">how to avoid going over your guest parking hour limit</a>.</p>
+<h2>What hour tracking does and does not do</h2>
+<p>Seeing the numbers is the point. Metro Parking shows month-to-date hours for each vehicle so you can see where you stand against your community's limit. It does not block a registration that would go over, and it does not extend permits for you.</p>
+<p>Expiration reminders and calendar alarms come with Metro Parking Pro and can help you notice when a permit is about to end. The first 3 registrations are free. For the basics of how limits work, see <a href="/metro-parking/guides/monthly-hours-tracking/monthly-guest-parking-hour-limit/">what a monthly guest parking hour limit is</a>, or read <a href="/metro-parking/guides/monthly-hours-tracking/track-guest-parking-hours-monthly/">how to track guest parking hours each month</a>.</p>
+<div class="seo-cta"><p><strong>Metro Parking</strong> registers guest parking at your community with one tap, shows every active permit and warns you before one expires. Coming to the App Store.</p><p><a href="/">Learn more</a></p></div>
+<h2>Frequently asked questions</h2>
+<h3>Does the hours view show each car or just one total?</h3><p>It shows month-to-date hours for each vehicle you have saved. That is what lets you see which plate is using the most.</p>
+<h3>Where do I find my community&#x27;s monthly limit?</h3><p>Ask your property management or leasing office, or check your lease and parking rules. The limit is set by your community, not by the app.</p>
+<h3>Can I get hours back by cancelling a permit?</h3><p>You can cancel a permit from the list on the Usage tab. Whether your community counts a cancelled permit's hours is a rule to confirm with your leasing office.</p>
+<h3>Will Metro Parking stop me from going over the limit?</h3><p>No. It shows your hours so you can plan, and Pro adds expiration reminders and calendar alarms. It does not block registrations.</p>
+<h3>Can I download Metro Parking today?</h3><p>It is coming to the App Store and is made for iPhone. Questions can go to support@vritam.com.</p>
+<h2>Related guides</h2><ul class="seo-related"><li><a href="/guides/monthly-hours-tracking/monthly-guest-parking-hour-limit/">What is a monthly guest parking hour limit?</a></li><li><a href="/guides/monthly-hours-tracking/plan-guest-parking-for-a-week-long-visit/">How do I plan guest parking for a week-long visit?</a></li><li><a href="/guides/monthly-hours-tracking/track-guest-parking-hours-monthly/">How do I track guest parking hours each month?</a></li><li><a href="/guides/monthly-hours-tracking/avoid-going-over-guest-parking-hour-limit/">How do I avoid going over my guest parking hour limit?</a></li><li><a href="/guides/expiration-reminders-and-calendar-alarms/guest-overstaying-parking-permit/">My guest keeps overstaying their parking permit. What can I do?</a></li><li><a href="/guides/expiration-reminders-and-calendar-alarms/what-happens-when-guest-permit-expires/">What happens when a guest parking permit expires?</a></li></ul></div></main>
+
+
+<footer>
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+    <p>&copy; <span id="y"></span> Metro Parking. Not affiliated with Apple Inc.</p>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
