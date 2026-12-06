@@ -29,6 +29,7 @@
 - [What is a monthly guest parking hour limit?](https://nithinrgaddam.github.io/metro-parking/guides/monthly-hours-tracking/monthly-guest-parking-hour-limit/): A monthly guest parking hour limit caps how long visitors can park each month. Learn how it works, what to ask management, and how to track hours.
 - [How do I plan guest parking for a week-long visit?](https://nithinrgaddam.github.io/metro-parking/guides/monthly-hours-tracking/plan-guest-parking-for-a-week-long-visit/): Planning guest parking for a week-long visit: find your community's limit, add up the hours, and check month-to-date hours as the days pass.
 - [Which guest car is using up my parking hours?](https://nithinrgaddam.github.io/metro-parking/guides/monthly-hours-tracking/which-guest-car-uses-most-parking-hours/): See which guest plate has used the most hours this month, add up each car's time, and plan the rest of the month under your community's limit.
+- [How do I handle guest parking for a partner who stays most weekends?](https://nithinrgaddam.github.io/metro-parking/guides/monthly-hours-tracking/guest-parking-partner-weekends/): Weekend stays add up fast. See how to count your partner's guest parking hours across a month and track them against your community's limit.
 
 ### Multiple Vehicles
 

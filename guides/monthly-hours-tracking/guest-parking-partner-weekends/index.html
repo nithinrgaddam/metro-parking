@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<base href="/metro-parking/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230A84FF'/><g fill='white'><rect x='24' y='44' width='52' height='24' rx='9'/><rect x='32' y='32' width='36' height='18' rx='8'/><circle cx='36' cy='70' r='6'/><circle cx='64' cy='70' r='6'/></g></svg>">
+<style>
+  :root{
+    --blue:#0A84FF; --ink:#0B0B0C; --muted:#6E6E73; --line:#E5E5EA;
+    --bg:#FFFFFF; --bg-soft:#F5F5F7; --card:#FFFFFF; --radius:18px;
+    --ui:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --ink:#F5F5F7; --muted:#98989D; --line:#2C2C2E; --bg:#000000; --bg-soft:#121214; --card:#1C1C1E; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--ui);background:var(--bg);color:var(--ink);line-height:1.65;
+       -webkit-font-smoothing:antialiased}
+  a{color:var(--blue);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);
+         backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);
+         border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:56px;max-width:1080px;
+       margin:0 auto;padding:0 20px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--ink);font-size:17px}
+  .brand:hover{text-decoration:none}
+  .mark{width:28px;height:28px;border-radius:8px;background:var(--blue);display:grid;place-items:center;flex:none}
+  .nav-links{display:flex;gap:22px;font-size:15px} .nav-links a{color:var(--muted)}
+  main{padding:48px 0 20px}
+  h1{font-size:clamp(28px,5vw,40px);letter-spacing:-.025em;margin:0 0 10px;font-weight:700}
+  .lede{color:var(--muted);font-size:17px;margin:0 0 30px}
+  h2{font-size:19px;font-weight:600;margin:38px 0 12px;letter-spacing:-.01em}
+  p,li{color:var(--muted);font-size:16px}
+  strong{color:var(--ink);font-weight:600}
+  .contact{background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+  .contact p{margin:0}
+  .faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+  details{border-bottom:1px solid var(--line)}
+  details:last-child{border-bottom:none}
+  summary{cursor:pointer;padding:17px 20px;font-weight:600;font-size:16px;color:var(--ink);
+          list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--muted);font-weight:400;font-size:20px;flex:none;line-height:1}
+  details[open] summary::after{content:"\2212"}
+  details p{margin:0;padding:0 20px 18px}
+  footer{padding:40px 0;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:14px;
+         margin-top:44px}
+  .foot-links{display:flex;gap:22px;justify-content:center;margin-bottom:12px;flex-wrap:wrap}
+  :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+</style>
+<title>Guest Parking for a Partner Who Stays Most Weekends - Metro Parking</title>
+<meta name="description" content="Weekend stays add up fast. See how to count your partner&#x27;s guest parking hours across a month and track them against your community&#x27;s limit.">
+<link rel="canonical" href="https://nithinrgaddam.github.io/metro-parking/guides/monthly-hours-tracking/guest-parking-partner-weekends/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Metro Parking">
+<meta property="og:title" content="Guest Parking for a Partner Who Stays Most Weekends - Metro Parking">
+<meta property="og:description" content="Weekend stays add up fast. See how to count your partner&#x27;s guest parking hours across a month and track them against your community&#x27;s limit.">
+<meta property="og:url" content="https://nithinrgaddam.github.io/metro-parking/guides/monthly-hours-tracking/guest-parking-partner-weekends/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://nithinrgaddam.github.io/metro-parking/guides/monthly-hours-tracking/guest-parking-partner-weekends/#article",
+   "headline": "How do I handle guest parking for a partner who stays most weekends?",
+   "description": "Weekend stays add up fast. See how to count your partner's guest parking hours across a month and track them against your community's limit.",
+   "url": "https://nithinrgaddam.github.io/metro-parking/guides/monthly-hours-tracking/guest-parking-partner-weekends/",
+   "mainEntityOfPage": "https://nithinrgaddam.github.io/metro-parking/guides/monthly-hours-tracking/guest-parking-partner-weekends/",
+   "datePublished": "2026-12-06",
+   "dateModified": "2026-12-06",
+   "author": {
+    "@type": "Organization",
+    "name": "Metro Parking",
+    "url": "https://nithinrgaddam.github.io/metro-parking/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Metro Parking",
+    "url": "https://nithinrgaddam.github.io/metro-parking/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does my partner's car still count as a guest car if it is here every weekend?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "That depends on your community. Many treat any car that does not live there as a guest, but a car that shows up every week may draw attention. Ask your leasing office how regular visitors are handled."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will Metro Parking stop me from registering over my limit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It shows your month-to-date hours for each vehicle so you can see where you stand against your community's limit. It does not block registrations or extend permits."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I keep my partner's car saved so I do not retype the plate every weekend?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You save each plate once, can add an optional nickname, and pick the vehicle when you register. Your email and phone fill in automatically."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many weekends can I register for free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The first 3 registrations are free. After that you need Metro Parking Pro, which removes the free registration limit and adds reminders and calendar alarms."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where do I get the parking passcode?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "From your property management or leasing office. Metro Parking does not issue passcodes. You enter yours in Settings, and it is stored in the iOS Keychain."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Metro Parking",
+     "item": "https://nithinrgaddam.github.io/metro-parking/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://nithinrgaddam.github.io/metro-parking/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Monthly Hours Tracking",
+     "item": "https://nithinrgaddam.github.io/metro-parking/guides/monthly-hours-tracking/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "How do I handle guest parking for a partner who stays most weekends?"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>.seo-crumbs{font-size:13px;opacity:.7;margin-bottom:12px}.seo-crumbs a{text-decoration:underline;text-underline-offset:3px}.seo-meta{font-size:12px;opacity:.6;letter-spacing:.06em;text-transform:uppercase}.seo-answer{font-size:1.12em}.seo-related li{margin-bottom:6px}.seo-cta{margin:32px 0;padding:22px;border:1px solid rgba(127,127,127,.25);border-radius:12px}</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">
+        <svg width="17" height="17" viewBox="0 0 100 100" aria-hidden="true"><g fill="white"><rect x="24" y="44" width="52" height="24" rx="9"/><rect x="32" y="32" width="36" height="18" rx="8"/><circle cx="36" cy="70" r="6"/><circle cx="64" cy="70" r="6"/></g></svg>
+      </span>
+      Metro Parking
+    </a>
+    <nav class="nav-links">
+      <a href="privacy.html">Privacy</a>
+      <a href="index.html">Home</a>
+    </nav>
+  </div>
+</header>
+
+
+<main><div class="wrap"><p class="seo-crumbs"><a href="/guides/">Guides</a> / <a href="/guides/monthly-hours-tracking/">Monthly Hours Tracking</a></p>
+<h1>How do I handle guest parking for a partner who stays most weekends?</h1>
+<p class="seo-meta">Updated 2026-12-06</p>
+<p class="seo-answer">Add up the hours, not the visits. A stay from Friday evening to Monday morning is around 60 hours, so four weekends can pass 240 hours in a month. Find your community's monthly guest limit, count every hour your partner's car is registered, and check the running total before each weekend. If the limit is tight, ask management about a regular-visitor option.</p>
+<h2>Why weekend stays add up faster than you expect</h2>
+<p>One weekend feels small. A month of them is not. Here is the math for a car that arrives Friday evening and leaves early Monday:</p>
+<ul><li>Friday 6 pm to Sunday 6 pm is 48 hours.</li><li>Friday 6 pm to Monday 8 am is 62 hours.</li><li>Four of those weekends is 248 hours. A month with five weekends is 310 hours.</li></ul>
+<p>Many communities cap guest parking hours per vehicle per month, and a partner who is there every weekend can use most of that cap without ever feeling like a long-term guest. Yours may count differently, so get the exact rule from your leasing office. If you are not sure what the limit means, start with <a href="/metro-parking/guides/monthly-hours-tracking/monthly-guest-parking-hour-limit/">what a monthly guest parking hour limit is</a>.</p>
+<h2>How to track one vehicle&#x27;s hours across the month</h2>
+<p>You only need to watch one car here: your partner's. Keep it simple and do the same thing every weekend.</p>
+<ul><li>Ask your leasing office for the monthly limit and how it is counted. Get it in writing if you can.</li><li>Count the weekends in the month. Some months have five.</li><li>After each stay, add the hours to a running total for that car.</li><li>Before the next weekend, subtract the total from the limit. That is what you have left.</li><li>If the remaining hours will not cover the next stay, change the plan before you register, not after.</li></ul>
+<p>Ask one more question while you are there: how is a stay counted if it runs across the end of a month? It is a common source of surprise. For a fuller routine, see <a href="/metro-parking/guides/monthly-hours-tracking/track-guest-parking-hours-monthly/">how to track guest parking hours each month</a>.</p>
+<h2>Watching month-to-date hours in Metro Parking</h2>
+<p>Metro Parking is an iPhone app that registers guest parking at your address. Its Monthly Hours Tracking shows month-to-date parking hours for each vehicle, so you can see where you stand against your community's limit without keeping your own tally.</p>
+<h3>Set it up once</h3>
+<ul><li>Sign in with Apple.</li><li>In Settings, choose your unit and enter your parking passcode. You get the passcode from your property management or leasing office. Metro Parking does not issue it.</li><li>Save your partner's plate. Give it a nickname if you like, so it is easy to pick later.</li></ul>
+<h3>Then each weekend</h3>
+<p>Choose the vehicle, a start time and a duration, and the permit is filed with your property's guest parking system. The Usage tab lists every permit at your address with a live status badge: active, upcoming or expired. You can cancel a permit from that list.</p>
+<p>The hours view is there to inform you. It shows your month-to-date total; it does not stop a registration that goes over your community's limit and it does not extend permits. Checking the number before you register is still up to you.</p>
+<p>Metro Parking is coming to the App Store and is for iPhone only. The first 3 registrations are free. A partner who visits every weekend will pass that quickly, and Metro Parking Pro removes the registration limit. Pro also includes expiration reminders and calendar alarms, which help when a stay ends on a Monday morning and you do not want to be the one watching the clock. Read more on the <a href="/metro-parking/">home page</a>.</p>
+<h2>What to do when you are close to the limit</h2>
+<p>If the running total says there are not enough hours left for every weekend, you have a few honest options:</p>
+<ul><li>Shorten a stay, for example by leaving Sunday night instead of Monday morning.</li><li>Skip the car for one weekend and have the visit happen by train, rideshare or your own car.</li><li>Ask management if there is a pass for regular visitors, or a way to register your partner's car as a longer-term vehicle.</li><li>If the rules allow it, park the car off the property for a night.</li></ul>
+<p>Pick one before the limit is reached. Going over can mean warnings or a tow, depending on your community. For more ideas, read <a href="/metro-parking/guides/monthly-hours-tracking/avoid-going-over-guest-parking-hour-limit/">how to avoid going over your guest parking hour limit</a>, or <a href="/metro-parking/guides/monthly-hours-tracking/plan-guest-parking-for-a-week-long-visit/">how to plan guest parking for a week-long visit</a> if a longer stay is coming up.</p>
+<div class="seo-cta"><p><strong>Metro Parking</strong> registers guest parking at your community with one tap, shows every active permit and warns you before one expires. Coming to the App Store.</p><p><a href="/">Learn more</a></p></div>
+<h2>Frequently asked questions</h2>
+<h3>Does my partner&#x27;s car still count as a guest car if it is here every weekend?</h3><p>That depends on your community. Many treat any car that does not live there as a guest, but a car that shows up every week may draw attention. Ask your leasing office how regular visitors are handled.</p>
+<h3>Will Metro Parking stop me from registering over my limit?</h3><p>No. It shows your month-to-date hours for each vehicle so you can see where you stand against your community's limit. It does not block registrations or extend permits.</p>
+<h3>Can I keep my partner&#x27;s car saved so I do not retype the plate every weekend?</h3><p>Yes. You save each plate once, can add an optional nickname, and pick the vehicle when you register. Your email and phone fill in automatically.</p>
+<h3>How many weekends can I register for free?</h3><p>The first 3 registrations are free. After that you need Metro Parking Pro, which removes the free registration limit and adds reminders and calendar alarms.</p>
+<h3>Where do I get the parking passcode?</h3><p>From your property management or leasing office. Metro Parking does not issue passcodes. You enter yours in Settings, and it is stored in the iOS Keychain.</p>
+<h2>Related guides</h2><ul class="seo-related"><li><a href="/guides/monthly-hours-tracking/track-guest-parking-hours-monthly/">How do I track guest parking hours each month?</a></li><li><a href="/guides/monthly-hours-tracking/which-guest-car-uses-most-parking-hours/">Which guest car is using up my parking hours?</a></li><li><a href="/guides/monthly-hours-tracking/monthly-guest-parking-hour-limit/">What is a monthly guest parking hour limit?</a></li><li><a href="/guides/monthly-hours-tracking/plan-guest-parking-for-a-week-long-visit/">How do I plan guest parking for a week-long visit?</a></li><li><a href="/guides/expiration-reminders-and-calendar-alarms/guest-overstaying-parking-permit/">My guest keeps overstaying their parking permit. What can I do?</a></li><li><a href="/guides/expiration-reminders-and-calendar-alarms/what-happens-when-guest-permit-expires/">What happens when a guest parking permit expires?</a></li></ul></div></main>
+
+
+<footer>
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+    <p>&copy; <span id="y"></span> Metro Parking. Not affiliated with Apple Inc.</p>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
