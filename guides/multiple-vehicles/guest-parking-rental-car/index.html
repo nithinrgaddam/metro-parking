@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<base href="/metro-parking/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230A84FF'/><g fill='white'><rect x='24' y='44' width='52' height='24' rx='9'/><rect x='32' y='32' width='36' height='18' rx='8'/><circle cx='36' cy='70' r='6'/><circle cx='64' cy='70' r='6'/></g></svg>">
+<style>
+  :root{
+    --blue:#0A84FF; --ink:#0B0B0C; --muted:#6E6E73; --line:#E5E5EA;
+    --bg:#FFFFFF; --bg-soft:#F5F5F7; --card:#FFFFFF; --radius:18px;
+    --ui:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --ink:#F5F5F7; --muted:#98989D; --line:#2C2C2E; --bg:#000000; --bg-soft:#121214; --card:#1C1C1E; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--ui);background:var(--bg);color:var(--ink);line-height:1.65;
+       -webkit-font-smoothing:antialiased}
+  a{color:var(--blue);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);
+         backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);
+         border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:56px;max-width:1080px;
+       margin:0 auto;padding:0 20px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--ink);font-size:17px}
+  .brand:hover{text-decoration:none}
+  .mark{width:28px;height:28px;border-radius:8px;background:var(--blue);display:grid;place-items:center;flex:none}
+  .nav-links{display:flex;gap:22px;font-size:15px} .nav-links a{color:var(--muted)}
+  main{padding:48px 0 20px}
+  h1{font-size:clamp(28px,5vw,40px);letter-spacing:-.025em;margin:0 0 10px;font-weight:700}
+  .lede{color:var(--muted);font-size:17px;margin:0 0 30px}
+  h2{font-size:19px;font-weight:600;margin:38px 0 12px;letter-spacing:-.01em}
+  p,li{color:var(--muted);font-size:16px}
+  strong{color:var(--ink);font-weight:600}
+  .contact{background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+  .contact p{margin:0}
+  .faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+  details{border-bottom:1px solid var(--line)}
+  details:last-child{border-bottom:none}
+  summary{cursor:pointer;padding:17px 20px;font-weight:600;font-size:16px;color:var(--ink);
+          list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--muted);font-weight:400;font-size:20px;flex:none;line-height:1}
+  details[open] summary::after{content:"\2212"}
+  details p{margin:0;padding:0 20px 18px}
+  footer{padding:40px 0;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:14px;
+         margin-top:44px}
+  .foot-links{display:flex;gap:22px;justify-content:center;margin-bottom:12px;flex-wrap:wrap}
+  :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+</style>
+<title>Guest Parking for a Visitor in a Rental Car - Metro Parking</title>
+<meta name="description" content="Your visitor&#x27;s rental has a new plate every trip. Learn how to get it, register it fast, and keep each rental car easy to pick later.">
+<link rel="canonical" href="https://nithinrgaddam.github.io/metro-parking/guides/multiple-vehicles/guest-parking-rental-car/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Metro Parking">
+<meta property="og:title" content="Guest Parking for a Visitor in a Rental Car - Metro Parking">
+<meta property="og:description" content="Your visitor&#x27;s rental has a new plate every trip. Learn how to get it, register it fast, and keep each rental car easy to pick later.">
+<meta property="og:url" content="https://nithinrgaddam.github.io/metro-parking/guides/multiple-vehicles/guest-parking-rental-car/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://nithinrgaddam.github.io/metro-parking/guides/multiple-vehicles/guest-parking-rental-car/#article",
+   "headline": "How do I register guest parking when my visitor drives a rental car?",
+   "description": "Your visitor's rental has a new plate every trip. Learn how to get it, register it fast, and keep each rental car easy to pick later.",
+   "url": "https://nithinrgaddam.github.io/metro-parking/guides/multiple-vehicles/guest-parking-rental-car/",
+   "mainEntityOfPage": "https://nithinrgaddam.github.io/metro-parking/guides/multiple-vehicles/guest-parking-rental-car/",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-07",
+   "author": {
+    "@type": "Organization",
+    "name": "Metro Parking",
+    "url": "https://nithinrgaddam.github.io/metro-parking/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Metro Parking",
+    "url": "https://nithinrgaddam.github.io/metro-parking/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can I register the rental car before my visitor arrives?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually not, because the plate is only known once they have the car. Ask for a photo of the plate at pickup, then register it with a start time that matches their arrival."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if the rental company gives my visitor a different car mid-trip?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Save the new plate as another vehicle and register it. If the first permit is no longer needed, you can cancel it from the Usage tab."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to retype a plate each time the same rental is used?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Once a plate is saved as a vehicle, you just pick it at registration time. A new rental with a new plate is simply a new vehicle."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Metro Parking cost anything to try with a rental visitor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The first 3 registrations are free. After that, Metro Parking Pro gives unlimited registrations, plus reminders and calendar alarms, billed through the App Store."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where do I get the parking passcode?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "From your property management or leasing office. Metro Parking does not issue passcodes, so get yours before you set up the app. For help with setup, see the support page."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Metro Parking",
+     "item": "https://nithinrgaddam.github.io/metro-parking/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://nithinrgaddam.github.io/metro-parking/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Multiple Vehicles",
+     "item": "https://nithinrgaddam.github.io/metro-parking/guides/multiple-vehicles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "How do I register guest parking when my visitor drives a rental car?"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>.seo-crumbs{font-size:13px;opacity:.7;margin-bottom:12px}.seo-crumbs a{text-decoration:underline;text-underline-offset:3px}.seo-meta{font-size:12px;opacity:.6;letter-spacing:.06em;text-transform:uppercase}.seo-answer{font-size:1.12em}.seo-related li{margin-bottom:6px}.seo-cta{margin:32px 0;padding:22px;border:1px solid rgba(127,127,127,.25);border-radius:12px}</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">
+        <svg width="17" height="17" viewBox="0 0 100 100" aria-hidden="true"><g fill="white"><rect x="24" y="44" width="52" height="24" rx="9"/><rect x="32" y="32" width="36" height="18" rx="8"/><circle cx="36" cy="70" r="6"/><circle cx="64" cy="70" r="6"/></g></svg>
+      </span>
+      Metro Parking
+    </a>
+    <nav class="nav-links">
+      <a href="privacy.html">Privacy</a>
+      <a href="index.html">Home</a>
+    </nav>
+  </div>
+</header>
+
+
+<main><div class="wrap"><p class="seo-crumbs"><a href="/guides/">Guides</a> / <a href="/guides/multiple-vehicles/">Multiple Vehicles</a></p>
+<h1>How do I register guest parking when my visitor drives a rental car?</h1>
+<p class="seo-meta">Updated 2026-12-07</p>
+<p class="seo-answer">Get the rental's license plate as soon as your visitor picks the car up, because it is different on every rental. Register that exact plate with your community's guest parking system for the days of the stay, and read it off the car or a photo rather than guessing. If the rental company swaps the car, register the new plate too. Note each plate and its dates so you know which car was parked when.</p>
+<h2>Why a rental car changes the usual routine</h2>
+<p>A visitor who drives their own car has one plate you can register again and again. A visitor in a rental has a different plate every trip, and sometimes a different one mid-trip.</p>
+<p>That causes two problems. You often do not know the plate until the car is in their hands, and a plate typed from memory or from the wrong car can leave a guest unregistered. Depending on your community, that can mean a warning or a tow, so it is worth getting right.</p>
+<p>The fix is a small routine: collect the plate at pickup, register it for the right dates, and keep a clear record of which rental was which.</p>
+<h2>Get the right plate before you register</h2>
+<p>Do not register on the day you book the trip. Wait until your visitor has the car, then follow these steps.</p>
+<ul><li>Ask your visitor to text you a photo of the rear plate once they are at the rental counter or in the lot. A photo beats a typed message because it avoids mix-ups like the letter O and the number 0.</li><li>Check the plate character by character against the photo before you save it.</li><li>Confirm the arrival date and how many days they plan to stay, so you can choose a start time and duration that cover the whole visit.</li><li>If the rental company swaps the car for any reason, ask for the new plate right away and register it as well.</li></ul>
+<p>Some rental agreements list the plate, but the photo from the actual car is the safest source.</p>
+<h2>Save the rental as a new vehicle in Metro Parking</h2>
+<p>Metro Parking is an iPhone app that is coming to the App Store. It treats each plate as a vehicle you keep on file, which suits a visitor whose car keeps changing.</p>
+<p>The one-time setup takes three steps: sign in with Apple, add your unit and your parking passcode in Settings, and save a plate. The passcode comes from your property management or leasing office. Metro Parking does not issue it.</p>
+<p>For each new rental, you do this:</p>
+<ul><li>In Settings, add the rental's license plate as a new vehicle.</li><li>Give it a nickname you will recognize, for example the visitor's name plus the month. The nickname is optional but helps a lot once you have several plates saved.</li><li>Tap Register, then pick that vehicle, a start time, a duration and a location. Your email and phone fill in automatically.</li><li>The permit is filed with your property's guest parking system.</li></ul>
+<p>Because every plate stays on file, picking the right car at registration time is a choice from a short, labeled list rather than retyping a plate. For more on labels, see <a href="/metro-parking/guides/multiple-vehicles/nickname-guest-car-parking-app/">how to nickname your guest's car</a>.</p>
+<h2>Keep track while the rental is parked</h2>
+<p>The Usage tab lists all parking at your address. Each permit shows a live badge: active, upcoming or expired. If your visitor returns the car early or plans change, you can cancel a permit right from that list.</p>
+<p>Metro Parking also shows month-to-date parking hours for each vehicle. Since a new rental is a new plate, that count is per vehicle. How your community counts limits is its own rule, so ask the leasing office if a visitor will stay for a long stretch.</p>
+<p>Expiration reminders and calendar alarms are part of Metro Parking Pro, which also removes the limit of 3 free registrations. They are handy for a visitor who is driving back to the airport and might lose track of the permit end time.</p>
+<h2>When this approach is not the right fit</h2>
+<p>Metro Parking only works for communities whose guest parking system your permits are filed with, and you still need a parking passcode from your property management. If you are not sure your community qualifies, ask the leasing office first.</p>
+<p>It is also built for iPhone only. If your visitor is the one who needs to register, or if the rental changes several times in one trip, the same rule applies: get each plate from the actual car and register it before it parks.</p>
+<p>If the same people visit often in their own cars, the <a href="/metro-parking/guides/multiple-vehicles/guest-parking-for-frequent-family-visitors/">guide for frequent family visitors</a> fits better. For short, repeat visits from workers, see the <a href="/metro-parking/guides/multiple-vehicles/guest-parking-for-cleaner-or-contractor/">cleaner or contractor guide</a>.</p>
+<div class="seo-cta"><p><strong>Metro Parking</strong> registers guest parking at your community with one tap, shows every active permit and warns you before one expires. Coming to the App Store.</p><p><a href="/">Learn more</a></p></div>
+<h2>Frequently asked questions</h2>
+<h3>Can I register the rental car before my visitor arrives?</h3><p>Usually not, because the plate is only known once they have the car. Ask for a photo of the plate at pickup, then register it with a start time that matches their arrival.</p>
+<h3>What if the rental company gives my visitor a different car mid-trip?</h3><p>Save the new plate as another vehicle and register it. If the first permit is no longer needed, you can cancel it from the Usage tab.</p>
+<h3>Do I have to retype a plate each time the same rental is used?</h3><p>No. Once a plate is saved as a vehicle, you just pick it at registration time. A new rental with a new plate is simply a new vehicle.</p>
+<h3>Does Metro Parking cost anything to try with a rental visitor?</h3><p>The first 3 registrations are free. After that, Metro Parking Pro gives unlimited registrations, plus reminders and calendar alarms, billed through the App Store.</p>
+<h3>Where do I get the parking passcode?</h3><p>From your property management or leasing office. Metro Parking does not issue passcodes, so get yours before you set up the app. For help with setup, see the <a href="/metro-parking/support.html">support page</a>.</p>
+<h2>Related guides</h2><ul class="seo-related"><li><a href="/guides/multiple-vehicles/guest-parking-for-frequent-family-visitors/">How do I handle guest parking for family who visit often?</a></li><li><a href="/guides/multiple-vehicles/nickname-guest-car-parking-app/">Can I nickname my guest&#x27;s car in a parking app?</a></li><li><a href="/guides/multiple-vehicles/guest-parking-for-cleaner-or-contractor/">How do I set up guest parking for my house cleaner or contractor?</a></li><li><a href="/guides/monthly-hours-tracking/which-guest-car-uses-most-parking-hours/">Which guest car is using up my parking hours?</a></li><li><a href="/guides/monthly-hours-tracking/guest-parking-partner-weekends/">How do I handle guest parking for a partner who stays most weekends?</a></li></ul></div></main>
+
+
+<footer>
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+    <p>&copy; <span id="y"></span> Metro Parking. Not affiliated with Apple Inc.</p>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
