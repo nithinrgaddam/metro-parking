@@ -37,6 +37,7 @@
 - [Can I nickname my guest's car in a parking app?](https://nithinrgaddam.github.io/metro-parking/guides/multiple-vehicles/nickname-guest-car-parking-app/): Yes, a saved plate can carry a nickname. Here is how nicknames help you pick the right guest car fast when you keep several plates on file.
 - [How do I set up guest parking for my house cleaner or contractor?](https://nithinrgaddam.github.io/metro-parking/guides/multiple-vehicles/guest-parking-for-cleaner-or-contractor/): How to register a regular house cleaner or contractor as a guest, and how to save each plate once with a nickname so every visit is quick.
 - [How do I register guest parking when my visitor drives a rental car?](https://nithinrgaddam.github.io/metro-parking/guides/multiple-vehicles/guest-parking-rental-car/): Your visitor's rental has a new plate every trip. Learn how to get it, register it fast, and keep each rental car easy to pick later.
+- [How do I save a guest license plate for next time?](https://nithinrgaddam.github.io/metro-parking/guides/multiple-vehicles/save-guest-license-plate/): Add a guest's license plate once, give it an optional nickname, then pick it from your list on every visit instead of retyping it.
 
 ### One-Tap Guest Registration
 
