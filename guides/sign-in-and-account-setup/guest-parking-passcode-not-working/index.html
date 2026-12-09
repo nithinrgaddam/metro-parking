@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<base href="/metro-parking/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230A84FF'/><g fill='white'><rect x='24' y='44' width='52' height='24' rx='9'/><rect x='32' y='32' width='36' height='18' rx='8'/><circle cx='36' cy='70' r='6'/><circle cx='64' cy='70' r='6'/></g></svg>">
+<style>
+  :root{
+    --blue:#0A84FF; --ink:#0B0B0C; --muted:#6E6E73; --line:#E5E5EA;
+    --bg:#FFFFFF; --bg-soft:#F5F5F7; --card:#FFFFFF; --radius:18px;
+    --ui:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --ink:#F5F5F7; --muted:#98989D; --line:#2C2C2E; --bg:#000000; --bg-soft:#121214; --card:#1C1C1E; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--ui);background:var(--bg);color:var(--ink);line-height:1.65;
+       -webkit-font-smoothing:antialiased}
+  a{color:var(--blue);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);
+         backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);
+         border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:56px;max-width:1080px;
+       margin:0 auto;padding:0 20px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--ink);font-size:17px}
+  .brand:hover{text-decoration:none}
+  .mark{width:28px;height:28px;border-radius:8px;background:var(--blue);display:grid;place-items:center;flex:none}
+  .nav-links{display:flex;gap:22px;font-size:15px} .nav-links a{color:var(--muted)}
+  main{padding:48px 0 20px}
+  h1{font-size:clamp(28px,5vw,40px);letter-spacing:-.025em;margin:0 0 10px;font-weight:700}
+  .lede{color:var(--muted);font-size:17px;margin:0 0 30px}
+  h2{font-size:19px;font-weight:600;margin:38px 0 12px;letter-spacing:-.01em}
+  p,li{color:var(--muted);font-size:16px}
+  strong{color:var(--ink);font-weight:600}
+  .contact{background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+  .contact p{margin:0}
+  .faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+  details{border-bottom:1px solid var(--line)}
+  details:last-child{border-bottom:none}
+  summary{cursor:pointer;padding:17px 20px;font-weight:600;font-size:16px;color:var(--ink);
+          list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--muted);font-weight:400;font-size:20px;flex:none;line-height:1}
+  details[open] summary::after{content:"\2212"}
+  details p{margin:0;padding:0 20px 18px}
+  footer{padding:40px 0;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:14px;
+         margin-top:44px}
+  .foot-links{display:flex;gap:22px;justify-content:center;margin-bottom:12px;flex-wrap:wrap}
+  :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+</style>
+<title>Guest Parking Passcode Not Working: Checklist - Metro Parking</title>
+<meta name="description" content="A short checklist for a guest parking passcode that will not go through: re-enter it, confirm your unit, then ask your property management or leasing office.">
+<link rel="canonical" href="https://nithinrgaddam.github.io/metro-parking/guides/sign-in-and-account-setup/guest-parking-passcode-not-working/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Metro Parking">
+<meta property="og:title" content="Guest Parking Passcode Not Working: Checklist - Metro Parking">
+<meta property="og:description" content="A short checklist for a guest parking passcode that will not go through: re-enter it, confirm your unit, then ask your property management or leasing office.">
+<meta property="og:url" content="https://nithinrgaddam.github.io/metro-parking/guides/sign-in-and-account-setup/guest-parking-passcode-not-working/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://nithinrgaddam.github.io/metro-parking/guides/sign-in-and-account-setup/guest-parking-passcode-not-working/#article",
+   "headline": "Why is my guest parking passcode not working?",
+   "description": "A short checklist for a guest parking passcode that will not go through: re-enter it, confirm your unit, then ask your property management or leasing office.",
+   "url": "https://nithinrgaddam.github.io/metro-parking/guides/sign-in-and-account-setup/guest-parking-passcode-not-working/",
+   "mainEntityOfPage": "https://nithinrgaddam.github.io/metro-parking/guides/sign-in-and-account-setup/guest-parking-passcode-not-working/",
+   "datePublished": "2026-12-09",
+   "dateModified": "2026-12-09",
+   "author": {
+    "@type": "Organization",
+    "name": "Metro Parking",
+    "url": "https://nithinrgaddam.github.io/metro-parking/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Metro Parking",
+    "url": "https://nithinrgaddam.github.io/metro-parking/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can the app give me a new guest parking passcode?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Metro Parking does not issue passcodes. Your property management or leasing office does, so ask them for a new one and enter it in Settings."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the passcode have to match my unit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Treat the two as a pair. If the unit you chose in Settings is not the one your passcode was issued for, it will fail the same way a wrong passcode does."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is my parking passcode the same as my account password?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. You sign in with Apple, so there is no password to create. The parking passcode is separate, and you add it in Settings after you sign in."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where is my passcode stored?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In the iOS Keychain on your iPhone. If you ever need to start over, Delete Account in Settings erases the saved passcode from your device."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Metro Parking",
+     "item": "https://nithinrgaddam.github.io/metro-parking/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://nithinrgaddam.github.io/metro-parking/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Sign In and Account Setup",
+     "item": "https://nithinrgaddam.github.io/metro-parking/guides/sign-in-and-account-setup/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Why is my guest parking passcode not working?"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>.seo-crumbs{font-size:13px;opacity:.7;margin-bottom:12px}.seo-crumbs a{text-decoration:underline;text-underline-offset:3px}.seo-meta{font-size:12px;opacity:.6;letter-spacing:.06em;text-transform:uppercase}.seo-answer{font-size:1.12em}.seo-related li{margin-bottom:6px}.seo-cta{margin:32px 0;padding:22px;border:1px solid rgba(127,127,127,.25);border-radius:12px}</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">
+        <svg width="17" height="17" viewBox="0 0 100 100" aria-hidden="true"><g fill="white"><rect x="24" y="44" width="52" height="24" rx="9"/><rect x="32" y="32" width="36" height="18" rx="8"/><circle cx="36" cy="70" r="6"/><circle cx="64" cy="70" r="6"/></g></svg>
+      </span>
+      Metro Parking
+    </a>
+    <nav class="nav-links">
+      <a href="privacy.html">Privacy</a>
+      <a href="index.html">Home</a>
+    </nav>
+  </div>
+</header>
+
+
+<main><div class="wrap"><p class="seo-crumbs"><a href="/guides/">Guides</a> / <a href="/guides/sign-in-and-account-setup/">Sign In and Account Setup</a></p>
+<h1>Why is my guest parking passcode not working?</h1>
+<p class="seo-meta">Updated 2026-12-09</p>
+<p class="seo-answer">If a guest parking passcode is rejected, first re-enter it slowly, checking for typos, lookalike characters and stray spaces. Then confirm you are using it with the right unit or address. If it still fails, contact your property management or leasing office. They issue and control the passcode, so they can confirm it is current or give you a new one.</p>
+<h2>Start with the quick checks</h2>
+<p>Most passcode problems are small. Work through these in order before you contact anyone.</p>
+<ul><li><strong>Re-type it from the original.</strong> Read it from the message or letter your property sent you instead of typing from memory.</li><li><strong>Look for lookalikes.</strong> The letter O and the number 0, a lowercase l and the number 1, and upper and lower case are easy to mix up.</li><li><strong>Check for extra spaces.</strong> A space at the start or end, often added when pasting, can make a correct passcode fail.</li><li><strong>Confirm the unit.</strong> A passcode belongs with a specific unit or address, so make sure the one you chose is yours.</li><li><strong>Think about when you got it.</strong> Properties can change or retire passcodes, so an old one may no longer work.</li><li><strong>Ask the property.</strong> If everything above checks out, contact your property management or leasing office.</li></ul>
+<h2>Re-enter the passcode in Settings</h2>
+<p>In Metro Parking, your parking passcode lives in Settings. Open Settings, choose your unit, and enter the passcode again. Typing it fresh is the quickest way to rule out a slip the first time around.</p>
+<p>Your passcode is kept in the iOS Keychain on your iPhone. Sign-in is Sign in with Apple only, so there is no account password to confuse with it. The parking passcode is a separate thing you add after signing in.</p>
+<p>Once it is saved, go back and try again. Pick your vehicle, tap Register and choose a duration.</p>
+<h2>Confirm the unit</h2>
+<p>A correct passcode with the wrong unit looks exactly like a wrong passcode. This is easy to miss if you moved recently or live in a large community with similar unit numbers.</p>
+<p>Setup is three steps, done once: sign in, add your unit and passcode, then save a plate. If you have just moved, <a href="/metro-parking/guides/sign-in-and-account-setup/set-up-guest-parking-after-moving-in/">how to set up guest parking after moving in</a> walks through it from the start.</p>
+<h2>Ask your property management or leasing office</h2>
+<p>Metro Parking does not issue passcodes. Yours comes from your property management or leasing office, so they are the ones who can say whether it is still valid or send you a new one.</p>
+<p>It helps to have this ready when you contact them:</p>
+<ul><li>Your name, unit number and building or address.</li><li>The passcode you are entering, so they can compare it with what they have on file.</li><li>A request for the guest parking passcode specifically, in case you were given a different code.</li><li>A question about whether it has changed recently and what the current one is.</li></ul>
+<p>If they give you a new passcode, enter it again in Settings and register your guest as usual.</p>
+<h2>If it still will not go through</h2>
+<p>Once your property has confirmed the passcode and unit and it still fails in the app, email support@vritam.com. Support is by email, so include your unit and what you see on screen. Leave the passcode itself out of the message.</p>
+<p>You can also find help on the <a href="/metro-parking/support.html">support page</a>, or read how the app handles your data in the <a href="/metro-parking/privacy.html">Privacy Policy</a>.</p>
+<div class="seo-cta"><p><strong>Metro Parking</strong> registers guest parking at your community with one tap, shows every active permit and warns you before one expires. Coming to the App Store.</p><p><a href="/">Learn more</a></p></div>
+<h2>Frequently asked questions</h2>
+<h3>Can the app give me a new guest parking passcode?</h3><p>No. Metro Parking does not issue passcodes. Your property management or leasing office does, so ask them for a new one and enter it in Settings.</p>
+<h3>Does the passcode have to match my unit?</h3><p>Treat the two as a pair. If the unit you chose in Settings is not the one your passcode was issued for, it will fail the same way a wrong passcode does.</p>
+<h3>Is my parking passcode the same as my account password?</h3><p>No. You sign in with Apple, so there is no password to create. The parking passcode is separate, and you add it in Settings after you sign in.</p>
+<h3>Where is my passcode stored?</h3><p>In the iOS Keychain on your iPhone. If you ever need to start over, Delete Account in Settings erases the saved passcode from your device.</p>
+<h2>Related guides</h2><ul class="seo-related"><li><a href="/guides/sign-in-and-account-setup/parking-app-without-a-password/">Can I use a parking app without a password?</a></li><li><a href="/guides/sign-in-and-account-setup/set-up-guest-parking-after-moving-in/">How do I set up guest parking after moving in?</a></li><li><a href="/guides/sign-in-and-account-setup/delete-metro-parking-account/">How do I delete my account in a parking app?</a></li><li><a href="/guides/sign-in-and-account-setup/cancel-guest-parking-app-subscription/">Can I cancel a guest parking app subscription anytime?</a></li><li><a href="/guides/multiple-vehicles/guest-parking-rental-car/">How do I register guest parking when my visitor drives a rental car?</a></li><li><a href="/guides/multiple-vehicles/save-guest-license-plate/">How do I save a guest license plate for next time?</a></li></ul></div></main>
+
+
+<footer>
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+    <p>&copy; <span id="y"></span> Metro Parking. Not affiliated with Apple Inc.</p>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

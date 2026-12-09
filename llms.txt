@@ -61,5 +61,6 @@
 - [Can I use a parking app without a password?](https://nithinrgaddam.github.io/metro-parking/guides/sign-in-and-account-setup/parking-app-without-a-password/): Yes. Metro Parking uses Sign in with Apple only, so there is no password to create and no email to verify. Here is the one-time setup that follows.
 - [How do I set up guest parking after moving in?](https://nithinrgaddam.github.io/metro-parking/guides/sign-in-and-account-setup/set-up-guest-parking-after-moving-in/): A first-week checklist for new residents: get your parking passcode, sign in, add your unit, save a plate, and register guests without any back and forth.
 - [Can I cancel a guest parking app subscription anytime?](https://nithinrgaddam.github.io/metro-parking/guides/sign-in-and-account-setup/cancel-guest-parking-app-subscription/): Yes, you can cancel anytime in iOS Settings under your name, then Subscriptions. Paid features stay until the end of the current billing period.
+- [Why is my guest parking passcode not working?](https://nithinrgaddam.github.io/metro-parking/guides/sign-in-and-account-setup/guest-parking-passcode-not-working/): A short checklist for a guest parking passcode that will not go through: re-enter it, confirm your unit, then ask your property management or leasing office.
 
 <!-- seo-agent:end -->
