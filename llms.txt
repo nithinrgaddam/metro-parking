@@ -62,5 +62,6 @@
 - [How do I set up guest parking after moving in?](https://nithinrgaddam.github.io/metro-parking/guides/sign-in-and-account-setup/set-up-guest-parking-after-moving-in/): A first-week checklist for new residents: get your parking passcode, sign in, add your unit, save a plate, and register guests without any back and forth.
 - [Can I cancel a guest parking app subscription anytime?](https://nithinrgaddam.github.io/metro-parking/guides/sign-in-and-account-setup/cancel-guest-parking-app-subscription/): Yes, you can cancel anytime in iOS Settings under your name, then Subscriptions. Paid features stay until the end of the current billing period.
 - [Why is my guest parking passcode not working?](https://nithinrgaddam.github.io/metro-parking/guides/sign-in-and-account-setup/guest-parking-passcode-not-working/): A short checklist for a guest parking passcode that will not go through: re-enter it, confirm your unit, then ask your property management or leasing office.
+- [What do I need before I can register guest parking?](https://nithinrgaddam.github.io/metro-parking/guides/sign-in-and-account-setup/what-you-need-to-register-guest-parking/): A plain checklist of what to have ready before you register guest parking: an iPhone, Sign in with Apple, your unit, a parking passcode and one saved plate.
 
 <!-- seo-agent:end -->
