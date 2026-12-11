@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<base href="/metro-parking/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230A84FF'/><g fill='white'><rect x='24' y='44' width='52' height='24' rx='9'/><rect x='32' y='32' width='36' height='18' rx='8'/><circle cx='36' cy='70' r='6'/><circle cx='64' cy='70' r='6'/></g></svg>">
+<style>
+  :root{
+    --blue:#0A84FF; --ink:#0B0B0C; --muted:#6E6E73; --line:#E5E5EA;
+    --bg:#FFFFFF; --bg-soft:#F5F5F7; --card:#FFFFFF; --radius:18px;
+    --ui:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --ink:#F5F5F7; --muted:#98989D; --line:#2C2C2E; --bg:#000000; --bg-soft:#121214; --card:#1C1C1E; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--ui);background:var(--bg);color:var(--ink);line-height:1.65;
+       -webkit-font-smoothing:antialiased}
+  a{color:var(--blue);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);
+         backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);
+         border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:56px;max-width:1080px;
+       margin:0 auto;padding:0 20px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--ink);font-size:17px}
+  .brand:hover{text-decoration:none}
+  .mark{width:28px;height:28px;border-radius:8px;background:var(--blue);display:grid;place-items:center;flex:none}
+  .nav-links{display:flex;gap:22px;font-size:15px} .nav-links a{color:var(--muted)}
+  main{padding:48px 0 20px}
+  h1{font-size:clamp(28px,5vw,40px);letter-spacing:-.025em;margin:0 0 10px;font-weight:700}
+  .lede{color:var(--muted);font-size:17px;margin:0 0 30px}
+  h2{font-size:19px;font-weight:600;margin:38px 0 12px;letter-spacing:-.01em}
+  p,li{color:var(--muted);font-size:16px}
+  strong{color:var(--ink);font-weight:600}
+  .contact{background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+  .contact p{margin:0}
+  .faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+  details{border-bottom:1px solid var(--line)}
+  details:last-child{border-bottom:none}
+  summary{cursor:pointer;padding:17px 20px;font-weight:600;font-size:16px;color:var(--ink);
+          list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--muted);font-weight:400;font-size:20px;flex:none;line-height:1}
+  details[open] summary::after{content:"\2212"}
+  details p{margin:0;padding:0 20px 18px}
+  footer{padding:40px 0;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:14px;
+         margin-top:44px}
+  .foot-links{display:flex;gap:22px;justify-content:center;margin-bottom:12px;flex-wrap:wrap}
+  :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+</style>
+<title>Is it safe to save license plates in a parking app? - Metro Parking</title>
+<meta name="description" content="A license plate is not a secret, but what sits next to it can be. Here is what to check, and how Metro Parking keeps your plates and passcode private.">
+<link rel="canonical" href="https://nithinrgaddam.github.io/metro-parking/guides/private-by-design/is-it-safe-to-save-license-plates/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Metro Parking">
+<meta property="og:title" content="Is it safe to save license plates in a parking app? - Metro Parking">
+<meta property="og:description" content="A license plate is not a secret, but what sits next to it can be. Here is what to check, and how Metro Parking keeps your plates and passcode private.">
+<meta property="og:url" content="https://nithinrgaddam.github.io/metro-parking/guides/private-by-design/is-it-safe-to-save-license-plates/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://nithinrgaddam.github.io/metro-parking/guides/private-by-design/is-it-safe-to-save-license-plates/#article",
+   "headline": "Is it safe to save license plates in a parking app?",
+   "description": "A license plate is not a secret, but what sits next to it can be. Here is what to check, and how Metro Parking keeps your plates and passcode private.",
+   "url": "https://nithinrgaddam.github.io/metro-parking/guides/private-by-design/is-it-safe-to-save-license-plates/",
+   "mainEntityOfPage": "https://nithinrgaddam.github.io/metro-parking/guides/private-by-design/is-it-safe-to-save-license-plates/",
+   "datePublished": "2026-12-11",
+   "dateModified": "2026-12-11",
+   "author": {
+    "@type": "Organization",
+    "name": "Metro Parking",
+    "url": "https://nithinrgaddam.github.io/metro-parking/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Metro Parking",
+    "url": "https://nithinrgaddam.github.io/metro-parking/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is a license plate personal information?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A plate is visible on your car, but it can be tied to you when it sits next to your name, phone and address. Treat the whole set as personal, and check how the app handles it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to make a password for Metro Parking?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Metro Parking uses Sign in with Apple only, so there is no password to create and no email to verify."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where does Metro Parking store my parking passcode?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In the iOS Keychain on your iPhone. The passcode itself comes from your property management or leasing office, not from the app."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does Delete Account do in Metro Parking?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In Settings, it erases your saved vehicles, contact details, passcode and parking history from your device and signs you out."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Metro Parking show ads or track me?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It has no ad SDKs, no analytics SDKs and no tracking across apps."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Metro Parking",
+     "item": "https://nithinrgaddam.github.io/metro-parking/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://nithinrgaddam.github.io/metro-parking/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Private by Design",
+     "item": "https://nithinrgaddam.github.io/metro-parking/guides/private-by-design/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Is it safe to save license plates in a parking app?"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>.seo-crumbs{font-size:13px;opacity:.7;margin-bottom:12px}.seo-crumbs a{text-decoration:underline;text-underline-offset:3px}.seo-meta{font-size:12px;opacity:.6;letter-spacing:.06em;text-transform:uppercase}.seo-answer{font-size:1.12em}.seo-related li{margin-bottom:6px}.seo-cta{margin:32px 0;padding:22px;border:1px solid rgba(127,127,127,.25);border-radius:12px}</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">
+        <svg width="17" height="17" viewBox="0 0 100 100" aria-hidden="true"><g fill="white"><rect x="24" y="44" width="52" height="24" rx="9"/><rect x="32" y="32" width="36" height="18" rx="8"/><circle cx="36" cy="70" r="6"/><circle cx="64" cy="70" r="6"/></g></svg>
+      </span>
+      Metro Parking
+    </a>
+    <nav class="nav-links">
+      <a href="privacy.html">Privacy</a>
+      <a href="index.html">Home</a>
+    </nav>
+  </div>
+</header>
+
+
+<main><div class="wrap"><p class="seo-crumbs"><a href="/guides/">Guides</a> / <a href="/guides/private-by-design/">Private by Design</a></p>
+<h1>Is it safe to save license plates in a parking app?</h1>
+<p class="seo-meta">Updated 2026-12-11</p>
+<p class="seo-answer">Usually, yes. A license plate is already visible to anyone who walks past your car, so the plate alone is low risk. What matters is what it is stored next to: your name, address, phone and any access codes. Look for an app with a trusted sign-in, secrets kept in secure device storage, no ad or analytics trackers, and a way to delete your data.</p>
+<h2>What the real risk is</h2>
+<p>A license plate is printed on the outside of your car. Anyone can read it, so the plate on its own is not a secret.</p>
+<p>The risk is what it gets saved next to. A plate stored beside your name, phone number, address and a parking passcode says a lot about you. That bundle is what deserves protection, and it is where a parking app earns or loses your trust.</p>
+<p>So the useful question is not whether an app holds a plate. It is how the app treats everything around it.</p>
+<h2>What to check before you trust a parking app</h2>
+<ul><li><strong>Sign-in.</strong> Does it make you invent another password? A reused password is a bigger weak spot than a plate. Sign in with Apple means there is no new password to leak.</li><li><strong>Where secrets live.</strong> Codes and passcodes belong in secure device storage, such as the iOS Keychain, not in plain text.</li><li><strong>Who else is inside the app.</strong> Ad and analytics SDKs are third-party code that ships with an app. Fewer of them means fewer outsiders watching what you do.</li><li><strong>Tracking.</strong> The app should not follow you across other apps.</li><li><strong>An exit.</strong> You should be able to erase what you saved without writing to anyone.</li></ul>
+<p>Compare that with a shared note or a texted list of plates and passcodes. Those usually fail most of the list, and nobody can delete them from your friend's phone.</p>
+<h2>How Metro Parking handles it</h2>
+<p>Metro Parking is an iPhone app for residents who register guest parking at their community. It is coming to the App Store. You save your plates once, so privacy has to be built in from the first tap.</p>
+<ul><li><strong>Sign in with Apple, nothing else.</strong> There is no password to create and no email to verify.</li><li><strong>Your passcode is in the iOS Keychain.</strong> The parking passcode comes from your property management or leasing office, and the app keeps it in the Keychain.</li><li><strong>No ad SDKs, no analytics SDKs.</strong> And no tracking across apps.</li><li><strong>Delete Account.</strong> In Settings, it erases your saved vehicles, contact details, passcode and parking history from your device and signs you out.</li></ul>
+<p>For more detail, see <a href="/metro-parking/guides/private-by-design/where-parking-passcode-is-stored/">Where does a parking app keep my passcode?</a> and <a href="/metro-parking/guides/private-by-design/parking-app-without-ads-or-trackers/">Is there a parking app without ads or trackers?</a>.</p>
+<h2>What still leaves your phone</h2>
+<p>Be clear-eyed about this part. A guest permit is only useful if the property knows which car it covers. So when you tap Register, the plate you picked is part of the permit that is filed with your property's guest parking system. No parking app can skip that and still do the job.</p>
+<p>What the app does not do is add outsiders to the picture: no ad SDKs, no analytics SDKs, no cross-app tracking. Delete Account clears what is saved on your device. What your property's guest parking system keeps is up to your property, so ask your leasing office if you want to know.</p>
+<p>For a plain list of what an app like this holds, read <a href="/metro-parking/guides/private-by-design/what-data-guest-parking-app-keeps/">What data does a guest parking app keep about me?</a> and the <a href="/metro-parking/privacy.html">Privacy Policy</a>.</p>
+<h2>Simple habits that help in any app</h2>
+<ul><li>Save only the plates you actually use for guests.</li><li>Keep your parking passcode out of group chats and shared notes.</li><li>Lock your phone with Face ID or a device passcode, since that protects everything inside your apps.</li><li>Read the privacy policy before you add a passcode or contact details to any app.</li><li>If you move or stop using an app, delete your account instead of leaving the data to sit there.</li></ul>
+<p>Questions about Metro Parking? Email support through the <a href="/metro-parking/support.html">Support page</a>.</p>
+<div class="seo-cta"><p><strong>Metro Parking</strong> registers guest parking at your community with one tap, shows every active permit and warns you before one expires. Coming to the App Store.</p><p><a href="/">Learn more</a></p></div>
+<h2>Frequently asked questions</h2>
+<h3>Is a license plate personal information?</h3><p>A plate is visible on your car, but it can be tied to you when it sits next to your name, phone and address. Treat the whole set as personal, and check how the app handles it.</p>
+<h3>Do I need to make a password for Metro Parking?</h3><p>No. Metro Parking uses Sign in with Apple only, so there is no password to create and no email to verify.</p>
+<h3>Where does Metro Parking store my parking passcode?</h3><p>In the iOS Keychain on your iPhone. The passcode itself comes from your property management or leasing office, not from the app.</p>
+<h3>What does Delete Account do in Metro Parking?</h3><p>In Settings, it erases your saved vehicles, contact details, passcode and parking history from your device and signs you out.</p>
+<h3>Does Metro Parking show ads or track me?</h3><p>No. It has no ad SDKs, no analytics SDKs and no tracking across apps.</p>
+<h2>Related guides</h2><ul class="seo-related"><li><a href="/guides/private-by-design/what-data-guest-parking-app-keeps/">What data does a guest parking app keep about me?</a></li><li><a href="/guides/private-by-design/where-parking-passcode-is-stored/">Where does a parking app keep my passcode?</a></li><li><a href="/guides/private-by-design/parking-app-without-ads-or-trackers/">Is there a parking app without ads or trackers?</a></li><li><a href="/guides/sign-in-and-account-setup/guest-parking-passcode-not-working/">Why is my guest parking passcode not working?</a></li><li><a href="/guides/sign-in-and-account-setup/what-you-need-to-register-guest-parking/">What do I need before I can register guest parking?</a></li></ul></div></main>
+
+
+<footer>
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+    <p>&copy; <span id="y"></span> Metro Parking. Not affiliated with Apple Inc.</p>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
