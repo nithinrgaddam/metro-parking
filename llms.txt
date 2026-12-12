@@ -55,6 +55,7 @@
 - [Is there a parking app without ads or trackers?](https://nithinrgaddam.github.io/metro-parking/guides/private-by-design/parking-app-without-ads-or-trackers/): Yes. How to check any parking app for ads and trackers, and how Metro Parking handles it: no ad SDKs, no analytics SDKs, Sign in with Apple.
 - [What data does a guest parking app keep about me?](https://nithinrgaddam.github.io/metro-parking/guides/private-by-design/what-data-guest-parking-app-keeps/): See what Metro Parking holds for you: saved vehicles, contact details, passcode and parking history, and how Delete Account clears them from your device.
 - [Is it safe to save license plates in a parking app?](https://nithinrgaddam.github.io/metro-parking/guides/private-by-design/is-it-safe-to-save-license-plates/): A license plate is not a secret, but what sits next to it can be. Here is what to check, and how Metro Parking keeps your plates and passcode private.
+- [What does tracking across apps mean on iPhone?](https://nithinrgaddam.github.io/metro-parking/guides/private-by-design/what-is-tracking-across-apps-iphone/): Cross-app tracking means apps link your activity across other apps and sites. Learn how to check it on iPhone and where Metro Parking stands.
 
 ### Sign In and Account Setup
 
